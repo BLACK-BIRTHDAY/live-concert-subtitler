@@ -1,0 +1,276 @@
+{
+  "band": "ave_mujica",
+  "display_name": "Ave Mujica",
+  "aliases": ["ave", "ave_a", "avemujica", "ave-mujica", "ave_mujica"],
+  "scheme_name": "绯月歌剧 · 方案 A (Crimson Moon Opera)",
+  "default_title": "Ave Mujica LIVE (JP/ZH Bilingual - Crimson Moon Opera)",
+  "header_comments": [
+    "; Ave Mujica LIVE Concert (BD 1080p)",
+    "; Preset A — 绯月歌剧 (Crimson Moon Opera) — Production Bilingual FX Subtitles",
+    "; Bundled static TTF fonts: Yu Mincho Demibold (yumindb.ttf), STZhongsong (STZHONGS.TTF), Palatino Linotype (pala/palab/palabi.ttf)"
+  ],
+  "width_mode": "heuristic",
+  "vocable_hide_zh": false,
+  "min_anim_dur_ms": 150,
+  "actor_fallback_chapter": false,
+  "plugins": {
+    "title_card": "baroque_opera",
+    "divider": "gothic_filigree",
+    "speaker_badge_mc": "opera_crest",
+    "speaker_badge_lyric": "opera_crest"
+  },
+  "fonts": {
+    "prefix": "AM",
+    "roles": {
+      "jp": {"family": "Yu Mincho Demibold", "ttf_name": "yumindb.ttf", "bold_tag": "\\b0"},
+      "zh": {"family": "STZhongsong", "ttf_name": "STZHONGS.TTF", "bold_tag": "\\b0"},
+      "en": {"family": "Palatino Linotype", "ttf_name": "palab.ttf", "bold_tag": "\\b1"}
+    },
+    "fallback_order": {
+      "yumindb.ttf": [["STZHONGS.TTF", "\\fnSTZhongsong\\b0"], ["pala.ttf", "\\fnPalatino Linotype\\b0"]],
+      "STZHONGS.TTF": [["yumindb.ttf", "\\fnYu Mincho Demibold\\b0"], ["pala.ttf", "\\fnPalatino Linotype\\b0"]],
+      "pala.ttf": [["yumindb.ttf", "\\fnYu Mincho Demibold\\b0"], ["STZHONGS.TTF", "\\fnSTZhongsong\\b0"]],
+      "palab.ttf": [["yumindb.ttf", "\\fnYu Mincho Demibold\\b0"], ["STZHONGS.TTF", "\\fnSTZhongsong\\b0"]],
+      "palabi.ttf": [["yumindb.ttf", "\\fnYu Mincho Demibold\\b0"], ["STZHONGS.TTF", "\\fnSTZhongsong\\b0"]]
+    },
+    "faces": [
+      {"orig_family": "Yu Mincho Demibold", "ttf_name": "yumindb.ttf", "win_src": "yumindb.ttf", "ttc_idx": null, "suffix": "YuMinchoDB", "embed_suffix": "YuMinchoDB_0.ttf", "subfamily": "Regular", "bold_tag": "\\b0", "primary_for_family": true},
+      {"orig_family": "STZhongsong", "ttf_name": "STZHONGS.TTF", "win_src": "STZHONGS.TTF", "ttc_idx": null, "suffix": "STZhongsong", "embed_suffix": "STZhongsong_0.ttf", "subfamily": "Regular", "bold_tag": "\\b0", "primary_for_family": true},
+      {"orig_family": "Palatino Linotype", "ttf_name": "pala.ttf", "win_src": "pala.ttf", "ttc_idx": null, "suffix": "Palatino", "embed_suffix": "Palatino_0.ttf", "subfamily": "Regular", "bold_tag": "\\b0", "primary_for_family": true},
+      {"orig_family": "Palatino Linotype", "ttf_name": "palab.ttf", "win_src": "palab.ttf", "ttc_idx": null, "suffix": "Palatino", "embed_suffix": "Palatino_B0.ttf", "subfamily": "Bold", "bold_tag": "\\b1"},
+      {"orig_family": "Palatino Linotype", "ttf_name": "palabi.ttf", "win_src": "palabi.ttf", "ttc_idx": null, "suffix": "Palatino", "embed_suffix": "Palatino_BI0.ttf", "subfamily": "Bold Italic", "bold_tag": "\\b1\\i1"}
+    ]
+  },
+  "styles": [
+    "Style: Lyric_ZH,STZhongsong,52,&H00F8F4FA,&H000000FF,&H0014081A,&H8008040E,0,0,0,0,100,100,2.5,0,1,1.9,1.0,2,80,80,34,1",
+    "Style: Lyric_JP,Yu Mincho Demibold,38,&H00F2E6EC,&H000000FF,&H0014081A,&H8008040E,0,0,0,0,100,100,1.8,0,1,1.6,0.8,2,80,80,120,1",
+    "Style: Whisper_ZH,STZhongsong,48,&H0CFAEDE2,&H000000FF,&H00221216,&H80080610,0,-1,0,0,100,100,1.5,0,1,1.5,0.6,2,80,80,36,1",
+    "Style: Whisper_JP,Yu Mincho Demibold,36,&H10F6E8DE,&H000000FF,&H00221216,&H80080610,0,-1,0,0,100,100,1.5,0,1,1.4,0.5,2,80,80,104,1",
+    "Style: Spoken_ZH,STZhongsong,50,&H00F6EAFA,&H000000FF,&H001E0822,&H800A0310,0,-1,0,0,100,100,2.2,0,1,1.9,1.0,2,80,80,34,1",
+    "Style: Spoken_JP,Yu Mincho Demibold,37,&H00ECE0F4,&H000000FF,&H001E0822,&H800A0310,0,-1,0,0,100,100,1.6,0,1,1.6,0.8,2,80,80,120,1",
+    "Style: Spoken_Tag,Palatino Linotype,25,&H009ED0EA,&H000000FF,&H0018061C,&H800A0310,-1,-1,0,0,100,100,2.6,0,1,1.5,0.8,2,80,80,168,1",
+    "Style: ChorusBG_ZH,STZhongsong,46,&H00EFE0F2,&H000000FF,&H001E0A24,&H8008040E,0,-1,0,0,100,100,2.0,0,1,1.7,0.8,2,80,80,36,1",
+    "Style: ChorusBG_JP,Yu Mincho Demibold,35,&H00E4D4EA,&H000000FF,&H001E0A24,&H8008040E,0,-1,0,0,100,100,1.4,0,1,1.5,0.7,2,80,80,114,1",
+    "Style: ChorusBG_Top_ZH,STZhongsong,42,&H00EFE0F2,&H000000FF,&H001E0A24,&H8008040E,0,-1,0,0,100,100,1.8,0,1,1.6,0.8,8,120,120,84,1",
+    "Style: ChorusBG_Top_JP,Yu Mincho Demibold,33,&H00E4D4EA,&H000000FF,&H001E0A24,&H8008040E,0,-1,0,0,100,100,1.2,0,1,1.4,0.7,8,120,120,38,1",
+    "Style: SFX_JP,Yu Mincho Demibold,36,&H00F4EBF4,&H000000FF,&H001A0820,&H800A0310,0,0,0,0,100,100,1.2,0,1,1.7,0.8,2,80,80,98,1",
+    "Style: SFX_ZH,STZhongsong,46,&H00F6EAFA,&H000000FF,&H001A0820,&H800A0310,0,0,0,0,100,100,2.0,0,1,1.9,1.0,2,80,80,40,1",
+    "Style: Narr_ZH,STZhongsong,46,&H00F4ECF6,&H000000FF,&H0018081E,&H8408040E,0,0,0,0,100,100,2.2,0,1,1.9,1.0,2,80,80,38,1",
+    "Style: Narr_JP,Yu Mincho Demibold,34,&H00ECE0EE,&H000000FF,&H0018081E,&H8408040E,0,-1,0,0,100,100,1.6,0,1,1.6,0.8,2,80,80,106,1",
+    "Style: Narr_Top_ZH,STZhongsong,43,&H00F4ECF6,&H000000FF,&H0018081E,&H8408040E,0,0,0,0,100,100,2.0,0,1,1.8,0.9,8,120,120,88,1",
+    "Style: Narr_Top_JP,Yu Mincho Demibold,32,&H00ECE0EE,&H000000FF,&H0018081E,&H8408040E,0,-1,0,0,100,100,1.4,0,1,1.5,0.7,8,120,120,42,1",
+    "Style: Relay_ZH,STZhongsong,48,&H00F8F4FA,&H000000FF,&H0018081E,&H8408040E,0,0,0,0,100,100,2.2,0,1,1.9,1.0,2,80,80,36,1",
+    "Style: Relay_JP,Yu Mincho Demibold,36,&H00F2E6EC,&H000000FF,&H0018081E,&H8408040E,0,0,0,0,100,100,1.6,0,1,1.6,0.8,2,80,80,114,1",
+    "Style: MC_ZH,STZhongsong,45,&H00FAF6FC,&H000000FF,&H0016081C,&H8808040E,0,0,0,0,100,100,1.8,0,1,2.0,1.2,2,80,80,38,1",
+    "Style: MC_JP,Yu Mincho Demibold,33,&H00EFE4F2,&H000000FF,&H0016081C,&H8808040E,0,0,0,0,100,100,1.2,0,1,1.7,1.0,2,80,80,102,1",
+    "Style: Speaker_Tag,STZhongsong,25,&H009ED0EA,&H000000FF,&H0018061C,&H800A0310,0,0,0,0,100,100,1.8,0,1,1.9,0.8,2,80,80,164,1",
+    "Style: Title_Main,Palatino Linotype,40,&H00F8F4FA,&H000000FF,&H0016081C,&H800A0410,-1,0,0,0,100,100,1.2,0,1,1.8,0.9,7,60,60,48,1",
+    "Style: Title_Sub,STZhongsong,28,&H00E8DFEC,&H000000FF,&H0016081C,&H800A0410,0,-1,0,0,100,100,2.2,0,1,1.6,0.8,7,60,60,114,1",
+    "Style: Title_Credits,STZhongsong,21,&H00C8C0CE,&H000000FF,&H00140618,&H800A0410,0,0,0,0,100,100,0.8,0,1,1.4,0.6,7,60,60,152,1",
+    "Style: FX_Draw,Palatino Linotype,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1"
+  ],
+  "palette": {
+    "accent_primary": "&H94CAE6&",
+    "accent_crimson": "&H4622E4&",
+    "glow_crimson": "&H381CD0&",
+    "veil_bg": "&H130618&",
+    "wing_regular": "&HAAC8DE&",
+    "wing_climax": "&H82BCE4&"
+  },
+  "members_config": {
+    "default_text_bgr": "&H9ED0EA&",
+    "default_bar_bgr": "&H8EC4E0&",
+    "display_mode": "stage"
+  },
+  "members": {
+    "doloris": {"display_zh": "三角初华", "display_en": "Doloris", "text_bgr": "&H5599BB&", "bar_bgr": "&H5599BB&", "aliases": ["doloris", "uika", "三角初华", "三角初華", "初华", "佐佐木李子", "佐々木李子"]},
+    "mortis": {"display_zh": "若叶睦", "display_en": "Mortis", "text_bgr": "&H88BB88&", "bar_bgr": "&H779977&", "aliases": ["mortis", "mutsumi", "若叶睦", "若葉睦", "睦", "渡濑结月", "渡瀬結月"]},
+    "timoris": {"display_zh": "八幡海铃", "display_en": "Timoris", "text_bgr": "&HBB9966&", "bar_bgr": "&H665533&", "aliases": ["timoris", "umiri", "八幡海铃", "八幡海鈴", "海铃", "冈田梦以", "岡田夢以"]},
+    "amoris": {"display_zh": "祐天寺若麦", "display_en": "Amoris", "text_bgr": "&H9966CC&", "bar_bgr": "&H7744AA&", "aliases": ["amoris", "nyamu", "祐天寺若麦", "若麦", "米泽茜", "米澤茜"]},
+    "oblivionis": {"display_zh": "丰川祥子", "display_en": "Oblivionis", "text_bgr": "&HCC9977&", "bar_bgr": "&HCC9977&", "aliases": ["oblivionis", "sakiko", "丰川祥子", "豊川祥子", "祥子", "高尾奏音"]},
+    "all": {"display_zh": "全员", "display_en": "Ave Mujica", "text_bgr": "&H9ED0EA&", "bar_bgr": "&H8EC4E0&", "aliases": ["all", "全员", "全員", "ave mujica"]}
+  },
+  "cues": {
+    "lyric": {
+      "jp_style": "Lyric_JP", "zh_style": "Lyric_ZH",
+      "y_jp": 962, "y_jp_solo": 1018, "y_zh": 1044, "an": 2,
+      "fade_in": 200, "fade_out": 220, "fade_min_in": 60, "fade_min_out": 80, "fade_div": 4,
+      "jp_fit": {"fs": 38, "fsp": 1.8, "max_w": 1420, "tag": "\\fs35\\fsp0.6"},
+      "jp_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H4416A6&\\3a&H64&\\bord4.8\\blur7.5\\shad0", "sort_order": 20},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 21}
+      ],
+      "zh_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H4416A6&\\3a&H58&\\bord5.5\\blur8.0\\shad0", "sort_order": 26},
+        {"layer": 2, "tags": "\\blur0.6", "sort_order": 27}
+      ],
+      "divider": {"y": 978, "mode": "regular"}
+    },
+    "chorus": {
+      "jp_style": "Lyric_JP", "zh_style": "Lyric_ZH",
+      "y_jp": 962, "y_jp_solo": 1018, "y_zh": 1044, "an": 2,
+      "fade_in": 180, "fade_out": 220, "fade_min_in": 60, "fade_min_out": 80, "fade_div": 4,
+      "jp_fit": {"fs": 38, "fsp": 1.8, "max_w": 1420, "tag": "\\fs35\\fsp0.6"},
+      "zh_fit": {"fs": 52, "fsp": 2.5, "max_w": 1560, "tag": "\\fs46\\fsp1.2"},
+      "jp_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H4622E4&\\3a&H4C&\\bord5.6\\blur8.5\\shad0", "sort_order": 20},
+        {"layer": 1, "tags": "\\1a&HFF&\\3c&H4416A6&\\3a&H60&\\bord3.2\\blur4.6\\shad0", "sort_order": 21},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 22}
+      ],
+      "zh_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H4622E4&\\3a&H42&\\bord6.4\\blur9.2\\shad0", "sort_order": 26},
+        {"layer": 1, "tags": "\\1a&HFF&\\3c&H4416A6&\\3a&H56&\\bord3.6\\blur5.0\\shad0", "sort_order": 27},
+        {"layer": 2, "tags": "\\blur0.6", "sort_order": 28}
+      ],
+      "divider": {"y": 978, "mode": "regular"}
+    },
+    "climax": {
+      "jp_style": "Lyric_JP", "zh_style": "Lyric_ZH",
+      "y_jp": 962, "y_jp_solo": 1018, "y_zh": 1044, "an": 2,
+      "fade_in": 120, "fade_out": 240, "fade_div": 4,
+      "jp_fit": {"fs": 38, "fsp": 1.8, "max_w": 1420, "tag": "\\fs35\\fsp0.6"},
+      "zh_fit": {"fs": 52, "fsp": 2.5, "max_w": 1560, "tag": "\\fs46\\fsp1.2"},
+      "jp_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H381CD0&\\3a&H2E&\\bord7.0\\blur10.2\\shad0", "sort_order": 20},
+        {"layer": 1, "tags": "\\1a&HFF&\\3c&H94CAE6&\\3a&H4E&\\bord3.8\\blur5.0\\shad0", "sort_order": 21},
+        {"layer": 2, "tags": "\\1c&HFFFFFF&\\blur0.5", "sort_order": 22}
+      ],
+      "zh_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H381CD0&\\3a&H26&\\bord7.8\\blur11.0\\shad0", "sort_order": 25},
+        {"layer": 1, "tags": "\\1a&HFF&\\3c&H94CAE6&\\3a&H46&\\bord4.2\\blur5.4\\shad0", "sort_order": 26},
+        {"layer": 2, "tags": "\\1c&HFFFFFF&\\blur0.6", "sort_order": 27}
+      ],
+      "divider": {"y": 978, "mode": "climax"}
+    },
+    "climax_p2_mode": "ave_flash",
+    "shout_alias": "climax",
+    "rap_alias": "spoken",
+    "spoken": {
+      "jp_style": "Spoken_JP", "zh_style": "Spoken_ZH",
+      "y_jp": 962, "y_jp_solo": 1018, "y_zh": 1044, "an": 2,
+      "fade_in": 180, "fade_out": 220, "fade_div": 4,
+      "speaker_y_bi": 908, "speaker_y_solo": 908, "speaker_badge": "opera_crest",
+      "jp_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H4818C8&\\3a&H46&\\bord5.5\\blur8.0\\shad0", "sort_order": 20},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 21}
+      ],
+      "zh_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H4818C8&\\3a&H42&\\bord6.2\\blur8.5\\shad0", "sort_order": 26},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 27}
+      ],
+      "divider": {"y": 978, "mode": "regular"}
+    },
+    "whisper": {
+      "jp_style": "Whisper_JP", "zh_style": "Whisper_ZH",
+      "y_jp": 978, "y_jp_solo": 1018, "y_zh": 1044, "an": 2,
+      "fade_in": 360, "fade_out": 420, "fade_div": 4,
+      "drift": {"start": 1.5, "end": 4.5, "max_ms": 3800},
+      "jp_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&HE4A678&\\3a&H44&\\bord6.2\\blur8.5\\shad0", "sort_order": 20},
+        {"layer": 2, "tags": "\\blur0.7", "sort_order": 21}
+      ],
+      "zh_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&HE4A678&\\3a&H40&\\bord6.8\\blur9.0\\shad0", "sort_order": 26},
+        {"layer": 2, "tags": "\\blur0.7", "sort_order": 27}
+      ],
+      "divider": null
+    },
+    "chorus_bg": {
+      "jp_style": "ChorusBG_JP", "zh_style": "ChorusBG_ZH",
+      "y_jp": 966, "y_jp_solo": 1018, "y_zh": 1044, "an": 2,
+      "fade_in": 180, "fade_out": 200, "fade_div": 4,
+      "jp_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H521E88&\\3a&H64&\\bord4.6\\blur7.0\\shad0", "sort_order": 20},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 21}
+      ],
+      "zh_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H521E88&\\3a&H5C&\\bord5.2\\blur7.5\\shad0", "sort_order": 26},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 27}
+      ],
+      "divider": {"y": 982, "mode": "soft_chorus"}
+    },
+    "chorus_bg_top": {
+      "jp_style": "ChorusBG_Top_JP", "zh_style": "ChorusBG_Top_ZH",
+      "y_jp": 38, "y_jp_solo": 38, "y_zh": 84, "an": 8,
+      "fade_in": 180, "fade_out": 200, "fade_div": 4,
+      "jp_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H521E88&\\3a&H64&\\bord4.2\\blur6.5\\shad0", "sort_order": 20},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 21}
+      ],
+      "zh_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H521E88&\\3a&H5C&\\bord4.8\\blur7.0\\shad0", "sort_order": 26},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 27}
+      ],
+      "divider": null
+    },
+    "narration": {
+      "jp_style": "Narr_JP", "zh_style": "Narr_ZH",
+      "y_jp": 972, "y_jp_solo": 1018, "y_zh": 1042, "an": 2,
+      "fade_in": 260, "fade_out": 300, "fade_div": 4,
+      "jp_fit": {"fs": 34, "fsp": 1.6, "max_w": 1500, "tag": "\\fs31\\fsp0.8"},
+      "zh_fit": {"fs": 46, "fsp": 2.2, "max_w": 1580, "tag": "\\fs42\\fsp1.2"},
+      "jp_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H4416A6&\\3a&H58&\\bord4.8\\blur7.6\\shad0", "sort_order": 13},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 14}
+      ],
+      "zh_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H4416A6&\\3a&H4E&\\bord5.4\\blur8.2\\shad0", "sort_order": 15},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 16}
+      ],
+      "divider": {"y": 982, "mode": "soft_chorus"}
+    },
+    "narration_top": {
+      "jp_style": "Narr_Top_JP", "zh_style": "Narr_Top_ZH",
+      "y_jp": 42, "y_jp_solo": 42, "y_zh": 88, "an": 8,
+      "fade_in": 260, "fade_out": 300, "fade_div": 4,
+      "jp_fit": {"fs": 32, "fsp": 1.4, "max_w": 1500, "tag": "\\fs29\\fsp0.7"},
+      "zh_fit": {"fs": 43, "fsp": 2.0, "max_w": 1580, "tag": "\\fs39\\fsp1.1"},
+      "jp_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H4416A6&\\3a&H58&\\bord4.4\\blur7.2\\shad0", "sort_order": 13},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 14}
+      ],
+      "zh_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H4416A6&\\3a&H50&\\bord5.0\\blur7.8\\shad0", "sort_order": 15},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 16}
+      ],
+      "divider": null
+    },
+    "relay": {
+      "jp_style": "Relay_JP", "zh_style": "Relay_ZH",
+      "y_jp": 964, "y_jp_solo": 1018, "y_zh": 1044, "an": 2,
+      "fade_in": 180, "fade_out": 220, "fade_div": 4,
+      "speaker_y_bi": 908, "speaker_y_solo": 956, "speaker_badge": "opera_crest",
+      "use_member_glow": true,
+      "jp_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c{MEMBER_BAR}\\3a&H4E&\\bord5.2\\blur8.0\\shad0", "sort_order": 13},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 14}
+      ],
+      "zh_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c{MEMBER_BAR}\\3a&H44&\\bord5.8\\blur8.6\\shad0", "sort_order": 15},
+        {"layer": 2, "tags": "\\blur0.5", "sort_order": 16}
+      ],
+      "divider": {"y": 980, "mode": "relay"}
+    },
+    "sfx": {
+      "jp_style": "SFX_JP", "zh_style": "SFX_ZH",
+      "y_jp": 982, "y_jp_upper": 890, "y_zh": 1038, "y_zh_upper": 946,
+      "scale": 114, "glow_3c": "&H3C18D8&", "glow_3a": "&H28&", "glow_bord": 7.0, "glow_blur": 9.0,
+      "fg_start_1c": "&H5232F2&", "fg_end_1c": "&HF6EAFA&", "fg_start_blur": 2.4, "fg_end_blur": 0.5
+    },
+    "mc": {
+      "jp_style": "MC_JP", "zh_style": "MC_ZH",
+      "y_jp": 978, "y_jp_solo": 1018, "y_zh": 1042, "an": 2,
+      "fade_in": 160, "fade_out": 180, "fade_div": 4,
+      "speaker_y_bi": 920, "speaker_y_solo": 962, "speaker_badge": "opera_crest",
+      "jp_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H14061C&\\3a&H52&\\bord4.2\\blur5.5\\shad0", "sort_order": 20},
+        {"layer": 2, "tags": "\\blur0.3", "sort_order": 21}
+      ],
+      "zh_layers": [
+        {"layer": 0, "tags": "\\1a&HFF&\\3c&H14061C&\\3a&H4A&\\bord4.8\\blur6.0\\shad0", "sort_order": 26},
+        {"layer": 2, "tags": "\\blur0.3", "sort_order": 27}
+      ],
+      "divider": null
+    }
+  }
+}

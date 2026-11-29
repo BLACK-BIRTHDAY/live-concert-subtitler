@@ -1,0 +1,47 @@
+{
+  "band": "ave_mujica",
+  "updated_at": "2026-11-26 12:07:52",
+  "source_concerts": [
+    "Ave Mujica LIVE TOUR 2026「Exitus」-FINAL- DAY2"
+  ],
+  "members": [
+    {
+      "role": "Gt. & Vo.",
+      "character_stage": "Doloris",
+      "cast_jp": "佐々木李子",
+      "cast_zh": "佐佐木李子",
+      "cast_nicknames": []
+    },
+    {
+      "role": "Gt.",
+      "character_stage": "Mortis",
+      "cast_jp": "渡瀬結月",
+      "cast_zh": "渡濑结月",
+      "cast_nicknames": []
+    },
+    {
+      "role": "Ba.",
+      "character_stage": "Timoris",
+      "cast_jp": "岡田夢以",
+      "cast_zh": "冈田梦以",
+      "cast_nicknames": []
+    },
+    {
+      "role": "Dr.",
+      "character_stage": "Amoris",
+      "cast_jp": "米澤茜",
+      "cast_zh": "米泽茜",
+      "cast_nicknames": []
+    },
+    {
+      "role": "Key.",
+      "character_stage": "Oblivionis",
+      "cast_jp": "高尾奏音",
+      "cast_zh": "高尾奏音",
+      "cast_nicknames": []
+    }
+  ],
+  "asr_homophone_traps_rule11": [],
+  "band_terms_and_catchphrases": [],
+  "sections": {}
+}

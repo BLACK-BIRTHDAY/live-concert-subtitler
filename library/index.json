@@ -1,0 +1,43 @@
+{
+  "updated_at": "2026-11-29 16:06:04",
+  "library_root": "D:\\Program Files\\live-concert-subtitler\\tmp\\gh_publish\\library",
+  "total_songs": 0,
+  "total_lrc": 0,
+  "bands": {
+    "ave_mujica": {
+      "song_count": 0,
+      "lrc_count": 0,
+      "glossary_rel_path": "glossaries/ave_mujica.json",
+      "theme_rel_path": "themes/ave_mujica.json",
+      "songs": []
+    },
+    "mygo": {
+      "song_count": 0,
+      "lrc_count": 0,
+      "glossary_rel_path": "glossaries/mygo.json",
+      "theme_rel_path": "themes/mygo.json",
+      "songs": []
+    },
+    "raise_a_suilen": {
+      "song_count": 0,
+      "lrc_count": 0,
+      "glossary_rel_path": "glossaries/raise_a_suilen.json",
+      "theme_rel_path": "themes/raise_a_suilen.json",
+      "songs": []
+    },
+    "roselia": {
+      "song_count": 0,
+      "lrc_count": 0,
+      "glossary_rel_path": "glossaries/roselia.json",
+      "theme_rel_path": "themes/roselia.json",
+      "songs": []
+    },
+    "togenashi_togeari": {
+      "song_count": 0,
+      "lrc_count": 0,
+      "glossary_rel_path": "glossaries/togenashi_togeari.json",
+      "theme_rel_path": "themes/togenashi_togeari.json",
+      "songs": []
+    }
+  }
+}

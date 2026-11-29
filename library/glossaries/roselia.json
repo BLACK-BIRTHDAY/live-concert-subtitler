@@ -1,0 +1,383 @@
+{
+  "band": "roselia",
+  "display_name": "Roselia",
+  "updated_at": "2026-11-29",
+  "standardized_names_rule": "Throughout all Simplified Chinese subtitles and Speaker_Tags (OpenCC t2s + embedded-font cmap gate; 「燐」U+71D0 explicitly exempted): 凑友希那 / 冰川纱夜 / 今井莉莎 / 宇田川亚子 / 白金燐子; VAs: 相羽爱奈 / 工藤晴香 / 远藤祐里香 (1st-gen) / 中岛由贵 (current) / 樱川惠 / 明坂聪美 (1st-gen) / 志崎桦音 (current).",
+  "lineups": {
+    "current": {
+      "label": "Current / 2nd-Gen Lineup (2018.11–present)",
+      "va_ids": ["aiba_aina", "kudo_haruka", "nakashima_yuki", "sakuragawa_megu", "shizaki_kanon"],
+      "speaker_ids": ["yukina", "sayo", "lisa", "ako", "rinko"]
+    },
+    "gen1": {
+      "label": "1st-Gen Original Lineup (2017–2018.05 Ewigkeit)",
+      "va_ids": ["aiba_aina", "kudo_haruka", "endo_yurika", "sakuragawa_megu", "akesaka_satomi"],
+      "speaker_ids": ["yukina", "sayo", "lisa_gen1", "ako", "rinko_gen1"]
+    },
+    "transition_2018": {
+      "label": "2018 Transition / Vier Lineup (2018.05–2018.09)",
+      "va_ids": ["aiba_aina", "kudo_haruka", "nakashima_yuki", "sakuragawa_megu", "akesaka_satomi"],
+      "speaker_ids": ["yukina", "sayo", "lisa", "ako", "rinko_gen1"]
+    }
+  },
+  "members": [
+    {
+      "va_id": "aiba_aina",
+      "speaker_id": "yukina",
+      "era": "all",
+      "role": "Vo.",
+      "cast_jp": "相羽あいな",
+      "cast_kana": "あいば あいな",
+      "cast_zh": "相羽爱奈",
+      "cast_nicknames": [
+        {"jp": "あいあい", "zh": "AiAi"},
+        {"jp": "あいなちゃん", "zh": "爱奈酱"},
+        {"jp": "相羽さん", "zh": "相羽桑"}
+      ],
+      "character_stage": "湊友希那",
+      "character_stage_kana": "みなと ゆきな",
+      "character_full_jp": "湊友希那",
+      "character_full_kana": "みなと ゆきな",
+      "character_full_zh": "凑友希那",
+      "character_nicknames": [
+        {"jp": "友希那", "zh": "友希那"},
+        {"jp": "友希那さん", "zh": "友希那桑"},
+        {"jp": "ゆきな", "zh": "友希那"}
+      ],
+      "image_color": "#881188",
+      "mc_style_notes": "主唱兼MC核心带动者；开场常以角色凑友希那威严冷峻口吻说出「頂点へ狂い咲け！」「私たちに全てを賭ける覚悟はある？」，安可及轻松MC环节迅速切换为声优相羽あいな高涨元气、带关西腔与前摔角手热血台风的反差搞笑（キャラくず）模式。"
+    },
+    {
+      "va_id": "kudo_haruka",
+      "speaker_id": "sayo",
+      "era": "all",
+      "role": "Gt.",
+      "cast_jp": "工藤晴香",
+      "cast_kana": "くどう はるか",
+      "cast_zh": "工藤晴香",
+      "cast_nicknames": [
+        {"jp": "くどはる", "zh": "Kudoharu / 晴香"},
+        {"jp": "KDHR", "zh": "KDHR"},
+        {"jp": "はるかちゃん", "zh": "晴香酱"}
+      ],
+      "character_stage": "氷川紗夜",
+      "character_stage_kana": "ひかわ さよ",
+      "character_full_jp": "氷川紗夜",
+      "character_full_kana": "ひかわ さよ",
+      "character_full_zh": "冰川纱夜",
+      "character_nicknames": [
+        {"jp": "紗夜", "zh": "纱夜"},
+        {"jp": "紗夜さん", "zh": "纱夜桑"},
+        {"jp": "さよ", "zh": "纱夜"}
+      ],
+      "image_color": "#00AABB",
+      "mc_style_notes": "吉他手；角色状态严谨克制、常与双胞胎妹妹冰川日菜和薯条（ポテト）梗相关；声优本人爽朗干脆、擅长控场吐槽与冷面幽默，吉他Solo与煽动台风极具摇滚气场。"
+    },
+    {
+      "va_id": "endo_yurika",
+      "speaker_id": "lisa_gen1",
+      "era": "gen1",
+      "role": "Ba.",
+      "cast_jp": "遠藤ゆりか",
+      "cast_kana": "えんどう ゆりか",
+      "cast_zh": "远藤祐里香",
+      "cast_zh_alt": "远藤佑里香（旧GB2312替代写法；现OpenCC+cmap门禁及嵌入字体已支持原字「远藤祐里香」）",
+      "cast_nicknames": [
+        {"jp": "ゆりしぃ", "zh": "Yurishii"},
+        {"jp": "ゆりかちゃん", "zh": "祐里香酱"}
+      ],
+      "character_stage": "今井リサ",
+      "character_stage_kana": "いまい りさ",
+      "character_full_jp": "今井リサ",
+      "character_full_kana": "いまい りさ",
+      "character_full_zh": "今井莉莎",
+      "character_nicknames": [
+        {"jp": "リサ", "zh": "莉莎"},
+        {"jp": "リサ姉", "zh": "莉莎姐"}
+      ],
+      "image_color": "#DD2200",
+      "mc_style_notes": "初代贝斯手（2017–2018.05.13 5th LIVE「Ewigkeit」毕业引退）；声音温暖明亮带辣妹亲和力，在初代公演（Rosenlied / Zeit / Ewigkeit）中担当全团润滑剂与高情感张力的告别MC。"
+    },
+    {
+      "va_id": "nakashima_yuki",
+      "speaker_id": "lisa",
+      "era": "current",
+      "role": "Ba.",
+      "cast_jp": "中島由貴",
+      "cast_kana": "なかしま ゆき",
+      "cast_zh": "中岛由贵",
+      "cast_nicknames": [
+        {"jp": "ゆっきー", "zh": "Yukki / 由贵"},
+        {"jp": "ゆきちゃん", "zh": "由贵酱"}
+      ],
+      "character_stage": "今井リサ",
+      "character_stage_kana": "いまい りさ",
+      "character_full_jp": "今井リサ",
+      "character_full_kana": "いまい りさ",
+      "character_full_zh": "今井莉莎",
+      "character_nicknames": [
+        {"jp": "リサ", "zh": "莉莎"},
+        {"jp": "リサ姉", "zh": "莉莎姐"}
+      ],
+      "image_color": "#DD2200",
+      "mc_style_notes": "现任二代贝斯手（2018.05.13 Ewigkeit 交接继承至今）；声线甜美温柔且稳重，MC中擅长接梗、整理话题并照顾成员情绪，常在告知环节担任流畅的说明担当。"
+    },
+    {
+      "va_id": "sakuragawa_megu",
+      "speaker_id": "ako",
+      "era": "all",
+      "role": "Dr.",
+      "cast_jp": "櫻川めぐ",
+      "cast_kana": "さくらがわ めぐ",
+      "cast_zh": "樱川惠",
+      "cast_nicknames": [
+        {"jp": "めぐちぃ", "zh": "Meguchii"},
+        {"jp": "めぐちゃん", "zh": "小惠 / 惠酱"}
+      ],
+      "character_stage": "宇田川あこ",
+      "character_stage_kana": "うだがわ あこ",
+      "character_full_jp": "宇田川あこ",
+      "character_full_kana": "うだがわ あこ",
+      "character_full_zh": "宇田川亚子",
+      "character_nicknames": [
+        {"jp": "あこ", "zh": "亚子"},
+        {"jp": "あこちゃん", "zh": "亚子酱"}
+      ],
+      "image_color": "#DD0088",
+      "mc_style_notes": "鼓手；角色状态活泼中二（爱说「かっこいー！」「闇の力」「お姉ちゃん（宇田川巴）」），声优本人元气直率且感性，常在MC中带动鼓点互动或情绪激动落泪致谢。"
+    },
+    {
+      "va_id": "akesaka_satomi",
+      "speaker_id": "rinko_gen1",
+      "era": "gen1",
+      "role": "Key.",
+      "cast_jp": "明坂聡美",
+      "cast_kana": "あけさか さとみ",
+      "cast_zh": "明坂聪美",
+      "cast_nicknames": [
+        {"jp": "あけちゃん", "zh": "Akechan / 聪美"},
+        {"jp": "あけしゃん", "zh": "明坂桑"}
+      ],
+      "character_stage": "白金燐子",
+      "character_stage_kana": "しろかね りんこ",
+      "character_full_jp": "白金燐子",
+      "character_full_kana": "しろかね りんこ",
+      "character_full_zh": "白金燐子",
+      "character_nicknames": [
+        {"jp": "りんりん", "zh": "燐燐 / Rinrin"},
+        {"jp": "燐子", "zh": "燐子"}
+      ],
+      "image_color": "#BBBBBB",
+      "mc_style_notes": "初代键盘手（2017–2018.09.17「Vier」因突发性失聪毕业）；角色状态下轻声细语腼腆克制，声优本人则是全团毒舌控场与吐槽担当，反差感极强。"
+    },
+    {
+      "va_id": "shizaki_kanon",
+      "speaker_id": "rinko",
+      "era": "current",
+      "role": "Key.",
+      "cast_jp": "志崎樺音",
+      "cast_kana": "しざき かのん",
+      "cast_zh": "志崎桦音",
+      "cast_nicknames": [
+        {"jp": "のんちゃん", "zh": "Nonchan / 桦音酱"},
+        {"jp": "かのんちゃん", "zh": "桦音酱"}
+      ],
+      "character_stage": "白金燐子",
+      "character_stage_kana": "しろかね りんこ",
+      "character_full_jp": "白金燐子",
+      "character_full_kana": "しろかね りんこ",
+      "character_full_zh": "白金燐子",
+      "character_nicknames": [
+        {"jp": "りんりん", "zh": "燐燐 / Rinrin"},
+        {"jp": "燐子", "zh": "燐子"}
+      ],
+      "image_color": "#BBBBBB",
+      "mc_style_notes": "现任二代键盘手（2018.11 正式加入至今）；古典钢琴与声乐科班出身，和声极稳；角色状态温柔含蓄，声优MC带天然治愈的淡定幽默感，常在安静吐嘈时引爆全场笑点。"
+    }
+  ],
+  "asr_homophone_traps_rule11": [
+    {
+      "wrong_asr_examples": ["ロゼ", "ロザリア", "ロゼリヤ", "路泽利亚"],
+      "correct_jp": "Roselia（ロゼリア）",
+      "correct_zh": "Roselia",
+      "notes": "乐队名；由 Rose（蔷薇）与 Camellia（山茶花）合成"
+    },
+    {
+      "wrong_asr_examples": ["ゆきな", "雪菜", "由紀奈", "幸奈", "湊雪菜"],
+      "correct_jp": "湊友希那（みなと ゆきな）",
+      "correct_zh": "凑友希那",
+      "notes": "主唱角色名；绝不能写成雪菜/由纪奈"
+    },
+    {
+      "wrong_asr_examples": ["相葉", "愛奈", "愛菜", "相羽愛奈", "あいばあいな"],
+      "correct_jp": "相羽あいな（あいば あいな）",
+      "correct_zh": "相羽爱奈",
+      "notes": "日文原名「あいな」为平假名；姓氏是「相羽」非「相葉」"
+    },
+    {
+      "wrong_asr_examples": ["小夜", "左代", "沙夜", "日川紗夜"],
+      "correct_jp": "氷川紗夜（ひかわ さよ）",
+      "correct_zh": "冰川纱夜",
+      "notes": "吉他手角色名；姓氏「氷川」常被误听为「日川」"
+    },
+    {
+      "wrong_asr_examples": ["工藤遥", "工藤春香", "くどはる"],
+      "correct_jp": "工藤晴香（くどう はるか） / くどはる",
+      "correct_zh": "工藤晴香 / Kudoharu",
+      "notes": "吉他手声优名"
+    },
+    {
+      "wrong_asr_examples": ["理沙", "莉萨", "今井理沙", "りさ"],
+      "correct_jp": "今井リサ（いまい りさ）",
+      "correct_zh": "今井莉莎",
+      "notes": "贝斯手角色名，中文标准译名「今井莉莎」"
+    },
+    {
+      "wrong_asr_examples": ["遠藤百合香", "遠藤由里香", "ゆりしー", "百合し"],
+      "correct_jp": "遠藤ゆりか（えんどう ゆりか） / ゆりしぃ",
+      "correct_zh": "远藤祐里香 / Yurishii",
+      "notes": "初代今井莉莎声优；日文名为平假名「ゆりか」"
+    },
+    {
+      "wrong_asr_examples": ["中島由紀", "中島由樹", "中島雪", "ユッキー"],
+      "correct_jp": "中島由貴（なかしま ゆき） / ゆっきー",
+      "correct_zh": "中岛由贵 / Yukki",
+      "notes": "现任今井莉莎声优；注意姓氏读作なかしま（非なかじま）"
+    },
+    {
+      "wrong_asr_examples": ["亜子", "阿子", "宇田川亜子", "うだがわあこ"],
+      "correct_jp": "宇田川あこ（うだがわ あこ）",
+      "correct_zh": "宇田川亚子",
+      "notes": "鼓手角色名，日文为平假名「あこ」"
+    },
+    {
+      "wrong_asr_examples": ["桜川恵", "櫻川恵", "めぐち", "巡ち"],
+      "correct_jp": "櫻川めぐ（さくらがわ めぐ） / めぐちぃ",
+      "correct_zh": "樱川惠 / Meguchii",
+      "notes": "鼓手声优名，日文姓用旧字「櫻川」、名为平假名「めぐ」"
+    },
+    {
+      "wrong_asr_examples": ["凛子", "林子", "倫子", "白金凛子", "白金磷子", "りんりん"],
+      "correct_jp": "白金燐子（しろかね りんこ） / りんりん",
+      "correct_zh": "白金燐子 / 燐燐",
+      "notes": "键盘手角色名；中文规范写法为「白金燐子」（OpenCC+cmap门禁已对「燐」显式豁免）"
+    },
+    {
+      "wrong_asr_examples": ["明坂智美", "明坂里美", "あけちゃん", "明しゃん"],
+      "correct_jp": "明坂聡美（あけさか さとみ） / あけちゃん",
+      "correct_zh": "明坂聪美 / Akechan",
+      "notes": "初代白金燐子声优"
+    },
+    {
+      "wrong_asr_examples": ["志崎花音", "志崎香音", "塩崎かのん", "のんちゃん"],
+      "correct_jp": "志崎樺音（しざき かのん） / のんちゃん",
+      "correct_zh": "志崎桦音 / Nonchan",
+      "notes": "现任白金燐子声优；易与高尾奏音（かのん）混淆，需结合语境区分"
+    },
+    {
+      "wrong_asr_examples": ["黒い酒", "狂い酒", "頂点へ黒い酒"],
+      "correct_jp": "頂点へ狂い咲け！",
+      "correct_zh": "向着顶点狂放绽放吧！",
+      "notes": "Roselia 最高频经典口号，ASR常将「狂い咲け」误听成「黒い酒」"
+    },
+    {
+      "wrong_asr_examples": ["ブラックシャツ", "ラダー", "ファイアーバード", "ネオアスペクト"],
+      "correct_jp": "BLACK SHOUT / LOUDER / FIRE BIRD / Neo-Aspect",
+      "correct_zh": "BLACK SHOUT / LOUDER / FIRE BIRD / Neo-Aspect",
+      "notes": "高频代表曲英文曲名"
+    },
+    {
+      "wrong_asr_examples": ["ザイシュタルク", "ローゼンコア", "ラウシュ", "エーヴィヒカイト", "フラム", "ヴァッサー"],
+      "correct_jp": "Sei stark / Rosenchor / Rausch / Ewigkeit / Flamme / Wasser",
+      "correct_zh": "Sei stark / Rosenchor / Rausch / Ewigkeit / Flamme / Wasser",
+      "notes": "Roselia 标志性德语公演名，极易被日语ASR听写成无意义片假名"
+    }
+  ],
+  "band_terms_and_catchphrases": [
+    {
+      "jp": "Roseliaに全てを賭ける覚悟はある？",
+      "zh": "你们做好将一切赌在Roselia身上的觉悟了吗？",
+      "notes": "凑友希那标志性开场/煽动台词"
+    },
+    {
+      "jp": "頂点へ狂い咲け！",
+      "zh": "向着顶点狂放绽放吧！",
+      "notes": "Roselia 标志性口号与全场呼应"
+    },
+    {
+      "jp": "青い薔薇（花言葉：夢かなう）",
+      "zh": "蓝色蔷薇（花语：梦想成真）",
+      "notes": "乐队象征物与荧光棒主色（深蓝/宝蓝）"
+    },
+    {
+      "jp": "バンドリーマー",
+      "zh": "BanG Dreamer / 各位",
+      "notes": "企划粉丝统一称呼"
+    },
+    {
+      "jp": "キャラくず",
+      "zh": "角色崩坏（反差搞笑模式）",
+      "notes": "Roselia 演唱会MC著名反差梗：演奏时高贵冷峻，MC时全员综艺人"
+    },
+    {
+      "jp": "アンコール / 銀テープ",
+      "zh": "安可 / 银彩带",
+      "notes": "演唱会返场及喷射彩带"
+    }
+  ],
+  "sections": {
+    "signature_songs": [
+      "BLACK SHOUT",
+      "LOUDER",
+      "Re:birth day",
+      "熱色スターマイン",
+      "ONENESS",
+      "Determination Symphony",
+      "Opera of the wasteland",
+      "軌跡",
+      "Neo-Aspect",
+      "R",
+      "BRAVE JEWEL",
+      "Safe and Sound",
+      "FIRE BIRD",
+      "Ringing Bloom",
+      "Avant-garde HISTORY",
+      "約束",
+      "ZEAL of proud",
+      "Song I am.",
+      "Break your desire",
+      "Blessing Chord",
+      "Proud of oneself",
+      "overtuRe",
+      "Swear ～Night & Day～",
+      "ROZEN HORIZON",
+      "THRONE OF ROSE",
+      "VIOLET LINE",
+      "Floral Haven",
+      "礎の花冠",
+      "Dazzle the Destiny",
+      "Requiem for Fate",
+      "Passionate Anthem",
+      "Singing \"OURS\"",
+      "Dear Gleam",
+      "Original Call"
+    ],
+    "landmark_lives_for_mc_callbacks": [
+      {"jp": "1st LIVE「Rosenlied」", "year": 2017, "zh": "1st LIVE「Rosenlied」"},
+      {"jp": "2nd LIVE「Zeit」", "year": 2017, "zh": "2nd LIVE「Zeit」"},
+      {"jp": "5th LIVE「Ewigkeit」", "year": 2018, "zh": "5th LIVE「Ewigkeit」", "notes": "遠藤ゆりか毕业、中島由貴交接"},
+      {"jp": "Roselia Fan Meeting 2018 /「Vier」", "year": 2018, "zh": "「Vier」", "notes": "明坂聡美毕业公演"},
+      {"jp": "「Hitze」", "year": 2019, "zh": "「Hitze」", "notes": "日本武道馆，现体制5人首次大舞台"},
+      {"jp": "単独ライブ「Flamme」/「Wasser」", "year": 2019, "zh": "富士急单独公演「Flamme」/「Wasser」"},
+      {"jp": "「Rausch」/「Rausch und/and Craziness」", "year": "2019-2021", "zh": "「Rausch」/ 与RAS合同公演「Rausch und/and Craziness」"},
+      {"jp": "「Edelstein」", "year": 2021, "zh": "「Edelstein」"},
+      {"jp": "「Episode of Roselia」", "year": 2022, "zh": "「Episode of Roselia」（富士急2DAYS）"},
+      {"jp": "「GALAXY to GALAXY」", "year": 2023, "zh": "Roselia×RAS合同公演「GALAXY to GALAXY」（有明体育馆）"},
+      {"jp": "「Farbe」", "year": 2023, "zh": "「Farbe」（有明体育馆）"},
+      {"jp": "LIVE TOUR「Rosenchor」", "year": 2024, "zh": "全国巡演「Rosenchor」"},
+      {"jp": "「Stille Nacht, Rosen Nacht」", "year": 2024, "zh": "「Stille Nacht, Rosen Nacht」（武藏野森林）"},
+      {"jp": "「Sei stark」", "year": 2025, "zh": "「Sei stark」（有明体育馆，2025.06.15）"},
+      {"jp": "ASIA TOUR「Neuweltfahrt」", "year": "2025-2026", "zh": "亚洲巡演「Neuweltfahrt」"}
+    ]
+  }
+}

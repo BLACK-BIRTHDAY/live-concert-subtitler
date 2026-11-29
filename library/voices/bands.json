@@ -1,0 +1,482 @@
+{
+  "schema_version": 1,
+  "description": "VA-centric band roster and lineup mapping for closed-set live concert MC speaker identification. Embeddings are stored per voice actress under library/voices/va/<va_id>.npz.",
+  "vas": {
+    "yomiya_hina": {
+      "name_jp": "羊宮妃那",
+      "name_zh": "羊宫妃那",
+      "name_en": "Hina Yomiya"
+    },
+    "tateishi_rin": {
+      "name_jp": "立石凛",
+      "name_zh": "立石凛",
+      "name_en": "Rin Tateishi"
+    },
+    "aoki_hina": {
+      "name_jp": "青木陽菜",
+      "name_zh": "青木阳菜",
+      "name_en": "Hina Aoki"
+    },
+    "kohinata_mika": {
+      "name_jp": "小日向美香",
+      "name_zh": "小日向美香",
+      "name_en": "Mika Kohinata"
+    },
+    "hayashi_koko": {
+      "name_jp": "林鼓子",
+      "name_zh": "林鼓子",
+      "name_en": "Coco Hayashi"
+    },
+    "raychell": {
+      "name_jp": "Raychell",
+      "name_zh": "Raychell",
+      "name_en": "Raychell"
+    },
+    "kohara_riko": {
+      "name_jp": "小原莉子",
+      "name_zh": "小原莉子",
+      "name_en": "Riko Kohara"
+    },
+    "natsume": {
+      "name_jp": "夏芽",
+      "name_zh": "夏芽",
+      "name_en": "Natsume"
+    },
+    "kurachi_reo": {
+      "name_jp": "倉知玲鳳",
+      "name_zh": "仓知玲凤",
+      "name_en": "Reo Kurachi"
+    },
+    "tsumugi_risa": {
+      "name_jp": "紡木吏佐",
+      "name_zh": "纺木吏佐",
+      "name_en": "Risa Tsumugi"
+    },
+    "sasaki_riko": {
+      "name_jp": "佐々木李子",
+      "name_zh": "佐佐木李子",
+      "name_en": "Rico Sasaki"
+    },
+    "watase_yuzuki": {
+      "name_jp": "渡瀬結月",
+      "name_zh": "渡濑结月",
+      "name_en": "Yuzuki Watase"
+    },
+    "okada_mei": {
+      "name_jp": "岡田夢以",
+      "name_zh": "冈田梦以",
+      "name_en": "Mei Okada"
+    },
+    "yonezawa_akane": {
+      "name_jp": "米澤茜",
+      "name_zh": "米泽茜",
+      "name_en": "Akane Yonezawa"
+    },
+    "takao_kanon": {
+      "name_jp": "高尾奏音",
+      "name_zh": "高尾奏音",
+      "name_en": "Kanon Takao"
+    },
+    "aiba_aina": {
+      "name_jp": "相羽あいな",
+      "name_zh": "相羽爱奈",
+      "name_en": "Aina Aiba"
+    },
+    "kudo_haruka": {
+      "name_jp": "工藤晴香",
+      "name_zh": "工藤晴香",
+      "name_en": "Haruka Kudo"
+    },
+    "endo_yurika": {
+      "name_jp": "遠藤ゆりか",
+      "name_zh": "远藤祐里香",
+      "name_en": "Yurika Endo"
+    },
+    "nakashima_yuki": {
+      "name_jp": "中島由貴",
+      "name_zh": "中岛由贵",
+      "name_en": "Yuki Nakashima"
+    },
+    "sakuragawa_megu": {
+      "name_jp": "櫻川めぐ",
+      "name_zh": "樱川惠",
+      "name_en": "Megu Sakuragawa"
+    },
+    "akesaka_satomi": {
+      "name_jp": "明坂聡美",
+      "name_zh": "明坂聪美",
+      "name_en": "Satomi Akesaka"
+    },
+    "shizaki_kanon": {
+      "name_jp": "志崎樺音",
+      "name_zh": "志崎桦音",
+      "name_en": "Kanon Shizaki"
+    },
+    "rina": {
+      "name_jp": "理名",
+      "name_zh": "理名",
+      "name_en": "Rina"
+    },
+    "yuri": {
+      "name_jp": "夕莉",
+      "name_zh": "夕莉",
+      "name_en": "Yuri"
+    },
+    "mirei": {
+      "name_jp": "美怜",
+      "name_zh": "美怜",
+      "name_en": "Mirei"
+    },
+    "natsu": {
+      "name_jp": "凪都",
+      "name_zh": "凪都",
+      "name_en": "Natsu"
+    },
+    "shuri": {
+      "name_jp": "朱李",
+      "name_zh": "朱李",
+      "name_en": "Shuri"
+    }
+  },
+  "bands": {
+    "mygo": {
+      "display_name": "MyGO!!!!!",
+      "aliases": ["mygo!!!!!", "mygo"],
+      "default_lineup": "full",
+      "lineups": {
+        "full": ["yomiya_hina", "tateishi_rin", "aoki_hina", "kohinata_mika", "hayashi_koko"],
+        "5member": ["yomiya_hina", "tateishi_rin", "aoki_hina", "kohinata_mika", "hayashi_koko"]
+      },
+      "members": [
+        {
+          "va_id": "yomiya_hina",
+          "speaker_id": "tomori",
+          "role": "Vo.",
+          "character_zh": "高松灯",
+          "character_jp": "高松燈",
+          "character_stage": "高松燈",
+          "image_color": "#77BBDD",
+          "aliases": ["tomori", "高松灯", "高松燈", "灯", "燈", "羊宫妃那", "羊宮妃那", "yomiya_hina"]
+        },
+        {
+          "va_id": "tateishi_rin",
+          "speaker_id": "anon",
+          "role": "Gt.",
+          "character_zh": "千早爱音",
+          "character_jp": "千早愛音",
+          "character_stage": "千早愛音",
+          "image_color": "#FF8899",
+          "aliases": ["anon", "千早爱音", "千早愛音", "爱音", "愛音", "立石凛", "tateishi_rin"]
+        },
+        {
+          "va_id": "aoki_hina",
+          "speaker_id": "rana",
+          "role": "Gt.",
+          "character_zh": "要乐奈",
+          "character_jp": "要楽奈",
+          "character_stage": "要楽奈",
+          "image_color": "#77DD77",
+          "aliases": ["rana", "raana", "要乐奈", "要楽奈", "乐奈", "楽奈", "青木阳菜", "青木陽菜", "aoki_hina"]
+        },
+        {
+          "va_id": "kohinata_mika",
+          "speaker_id": "soyo",
+          "role": "Ba.",
+          "character_zh": "长崎爽世",
+          "character_jp": "長崎そよ",
+          "character_stage": "長崎そよ",
+          "image_color": "#FFDD88",
+          "aliases": ["soyo", "长崎爽世", "長崎そよ", "爽世", "素世", "小日向美香", "kohinata_mika"]
+        },
+        {
+          "va_id": "hayashi_koko",
+          "speaker_id": "taki",
+          "role": "Dr.",
+          "character_zh": "椎名立希",
+          "character_jp": "椎名立希",
+          "character_stage": "椎名立希",
+          "image_color": "#7777AA",
+          "aliases": ["taki", "rikki", "椎名立希", "立希", "林鼓子", "hayashi_koko"]
+        }
+      ]
+    },
+    "raise_a_suilen": {
+      "display_name": "RAISE A SUILEN",
+      "aliases": ["ras", "raise_a_suilen", "raise-a-suilen"],
+      "default_lineup": "full",
+      "lineups": {
+        "full": ["raychell", "kohara_riko", "natsume", "kurachi_reo", "tsumugi_risa"],
+        "5member": ["raychell", "kohara_riko", "natsume", "kurachi_reo", "tsumugi_risa"]
+      },
+      "members": [
+        {
+          "va_id": "raychell",
+          "speaker_id": "layer",
+          "role": "Vo. & Ba.",
+          "character_zh": "和奏瑞依",
+          "character_jp": "和奏レイ",
+          "character_stage": "LAYER",
+          "image_color": "#FF2E4D",
+          "aliases": ["layer", "LAYER", "和奏瑞依", "和奏レイ", "Raychell", "raychell"]
+        },
+        {
+          "va_id": "kohara_riko",
+          "speaker_id": "lock",
+          "role": "Gt.",
+          "character_zh": "朝日六花",
+          "character_jp": "朝日六花",
+          "character_stage": "LOCK",
+          "image_color": "#AAEE22",
+          "aliases": ["lock", "LOCK", "朝日六花", "六花", "小原莉子", "kohara_riko"]
+        },
+        {
+          "va_id": "natsume",
+          "speaker_id": "masking",
+          "role": "Dr.",
+          "character_zh": "佐藤益木",
+          "character_jp": "佐藤ますき",
+          "character_stage": "MASKING",
+          "image_color": "#EEBB00",
+          "aliases": ["masking", "MASKING", "佐藤益木", "佐藤ますき", "益木", "夏芽", "natsume"]
+        },
+        {
+          "va_id": "kurachi_reo",
+          "speaker_id": "pareo",
+          "role": "Key.",
+          "character_zh": "鳰原令王那",
+          "character_jp": "鳰原れおな",
+          "character_stage": "PAREO",
+          "image_color": "#FF88CC",
+          "aliases": ["pareo", "PAREO", "鳰原令王那", "鳰原れおな", "仓知玲凤", "倉知玲鳳", "kurachi_reo"]
+        },
+        {
+          "va_id": "tsumugi_risa",
+          "speaker_id": "chu2",
+          "role": "DJ",
+          "character_zh": "珠手知由",
+          "character_jp": "珠手ちゆ",
+          "character_stage": "CHU²",
+          "image_color": "#00E5FF",
+          "aliases": ["chu2", "CHU²", "CHU2", "珠手知由", "珠手ちゆ", "纺木吏佐", "紡木吏佐", "tsumugi_risa"]
+        }
+      ]
+    },
+    "ave_mujica": {
+      "display_name": "Ave Mujica",
+      "aliases": ["avemujica", "ave_mujica", "ave-mujica", "mujica"],
+      "default_lineup": "full",
+      "lineups": {
+        "full": ["sasaki_riko", "watase_yuzuki", "okada_mei", "yonezawa_akane", "takao_kanon"],
+        "5member": ["sasaki_riko", "watase_yuzuki", "okada_mei", "yonezawa_akane", "takao_kanon"]
+      },
+      "members": [
+        {
+          "va_id": "sasaki_riko",
+          "speaker_id": "doloris",
+          "role": "Gt. & Vo.",
+          "character_zh": "三角初华",
+          "character_jp": "三角初華",
+          "character_stage": "Doloris",
+          "image_color": "#BB9955",
+          "aliases": ["doloris", "Doloris", "uika", "三角初华", "三角初華", "初华", "佐佐木李子", "佐々木李子", "sasaki_riko"]
+        },
+        {
+          "va_id": "watase_yuzuki",
+          "speaker_id": "mortis",
+          "role": "Gt.",
+          "character_zh": "若叶睦",
+          "character_jp": "若葉睦",
+          "character_stage": "Mortis",
+          "image_color": "#779977",
+          "aliases": ["mortis", "Mortis", "mutsumi", "若叶睦", "若葉睦", "睦", "渡濑结月", "渡瀬結月", "watase_yuzuki"]
+        },
+        {
+          "va_id": "okada_mei",
+          "speaker_id": "timoris",
+          "role": "Ba.",
+          "character_zh": "八幡海铃",
+          "character_jp": "八幡海鈴",
+          "character_stage": "Timoris",
+          "image_color": "#335566",
+          "aliases": ["timoris", "Timoris", "umiri", "八幡海铃", "八幡海鈴", "海铃", "冈田梦以", "岡田夢以", "okada_mei"]
+        },
+        {
+          "va_id": "yonezawa_akane",
+          "speaker_id": "amoris",
+          "role": "Dr.",
+          "character_zh": "祐天寺若麦",
+          "character_jp": "祐天寺にゃむ",
+          "character_stage": "Amoris",
+          "image_color": "#AA4477",
+          "aliases": ["amoris", "Amoris", "nyamu", "祐天寺若麦", "祐天寺にゃむ", "若麦", "米泽茜", "米澤茜", "yonezawa_akane"]
+        },
+        {
+          "va_id": "takao_kanon",
+          "speaker_id": "oblivionis",
+          "role": "Key.",
+          "character_zh": "丰川祥子",
+          "character_jp": "豊川祥子",
+          "character_stage": "Oblivionis",
+          "image_color": "#7799CC",
+          "aliases": ["oblivionis", "Oblivionis", "sakiko", "丰川祥子", "豊川祥子", "祥子", "高尾奏音", "takao_kanon"]
+        }
+      ]
+    },
+    "roselia": {
+      "display_name": "Roselia",
+      "aliases": ["roselia"],
+      "default_lineup": "current",
+      "lineups": {
+        "current": ["aiba_aina", "kudo_haruka", "nakashima_yuki", "sakuragawa_megu", "shizaki_kanon"],
+        "2nd_gen": ["aiba_aina", "kudo_haruka", "nakashima_yuki", "sakuragawa_megu", "shizaki_kanon"],
+        "gen1": ["aiba_aina", "kudo_haruka", "endo_yurika", "sakuragawa_megu", "akesaka_satomi"],
+        "1st_gen": ["aiba_aina", "kudo_haruka", "endo_yurika", "sakuragawa_megu", "akesaka_satomi"],
+        "original": ["aiba_aina", "kudo_haruka", "endo_yurika", "sakuragawa_megu", "akesaka_satomi"],
+        "transition_2018": ["aiba_aina", "kudo_haruka", "nakashima_yuki", "sakuragawa_megu", "akesaka_satomi"],
+        "vier": ["aiba_aina", "kudo_haruka", "nakashima_yuki", "sakuragawa_megu", "akesaka_satomi"]
+      },
+      "members": [
+        {
+          "va_id": "aiba_aina",
+          "speaker_id": "yukina",
+          "role": "Vo.",
+          "character_zh": "凑友希那",
+          "character_jp": "湊友希那",
+          "character_stage": "湊友希那",
+          "era": "all",
+          "image_color": "#881188",
+          "aliases": ["yukina", "凑友希那", "湊友希那", "友希那", "相羽爱奈", "相羽あいな", "aiba_aina"]
+        },
+        {
+          "va_id": "kudo_haruka",
+          "speaker_id": "sayo",
+          "role": "Gt.",
+          "character_zh": "冰川纱夜",
+          "character_jp": "氷川紗夜",
+          "character_stage": "氷川紗夜",
+          "era": "all",
+          "image_color": "#00AABB",
+          "aliases": ["sayo", "冰川纱夜", "氷川紗夜", "纱夜", "工藤晴香", "kudo_haruka"]
+        },
+        {
+          "va_id": "endo_yurika",
+          "speaker_id": "lisa_gen1",
+          "role": "Ba.",
+          "character_zh": "今井莉莎",
+          "character_jp": "今井リサ",
+          "character_stage": "今井リサ",
+          "era": "gen1",
+          "image_color": "#DD2200",
+          "aliases": ["lisa_gen1", "lisa", "今井莉莎", "今井リサ", "莉莎", "远藤祐里香", "遠藤ゆりか", "endo_yurika"]
+        },
+        {
+          "va_id": "nakashima_yuki",
+          "speaker_id": "lisa",
+          "role": "Ba.",
+          "character_zh": "今井莉莎",
+          "character_jp": "今井リサ",
+          "character_stage": "今井リサ",
+          "era": "current",
+          "image_color": "#DD2200",
+          "aliases": ["lisa", "lisa_current", "今井莉莎", "今井リサ", "莉莎", "中岛由贵", "中島由貴", "nakashima_yuki"]
+        },
+        {
+          "va_id": "sakuragawa_megu",
+          "speaker_id": "ako",
+          "role": "Dr.",
+          "character_zh": "宇田川亚子",
+          "character_jp": "宇田川あこ",
+          "character_stage": "宇田川あこ",
+          "era": "all",
+          "image_color": "#DD0088",
+          "aliases": ["ako", "宇田川亚子", "宇田川あこ", "亚子", "樱川惠", "櫻川めぐ", "sakuragawa_megu"]
+        },
+        {
+          "va_id": "akesaka_satomi",
+          "speaker_id": "rinko_gen1",
+          "role": "Key.",
+          "character_zh": "白金燐子",
+          "character_jp": "白金燐子",
+          "character_stage": "白金燐子",
+          "era": "gen1",
+          "image_color": "#BBBBBB",
+          "aliases": ["rinko_gen1", "rinko", "白金燐子", "白金磷子", "燐子", "明坂聪美", "明坂聡美", "akesaka_satomi"]
+        },
+        {
+          "va_id": "shizaki_kanon",
+          "speaker_id": "rinko",
+          "role": "Key.",
+          "character_zh": "白金燐子",
+          "character_jp": "白金燐子",
+          "character_stage": "白金燐子",
+          "era": "current",
+          "image_color": "#BBBBBB",
+          "aliases": ["rinko", "rinko_current", "白金燐子", "白金磷子", "燐子", "志崎桦音", "志崎樺音", "shizaki_kanon"]
+        }
+      ]
+    },
+    "togenashi_togeari": {
+      "display_name": "トゲナシトゲアリ",
+      "aliases": ["togenashi_togeari", "togenashi-togeari", "togetoge", "girls_band_cry", "gbc"],
+      "default_lineup": "5member",
+      "lineups": {
+        "5member": ["rina", "yuri", "mirei", "natsu", "shuri"],
+        "full": ["rina", "yuri", "mirei", "natsu", "shuri"],
+        "3member": ["rina", "yuri", "shuri"],
+        "trio": ["rina", "yuri", "shuri"]
+      },
+      "members": [
+        {
+          "va_id": "rina",
+          "speaker_id": "nina",
+          "role": "Vo.",
+          "character_zh": "井芹仁菜",
+          "character_jp": "井芹仁菜",
+          "character_stage": "井芹仁菜",
+          "image_color": "#E60033",
+          "aliases": ["nina", "井芹仁菜", "仁菜", "理名", "rina"]
+        },
+        {
+          "va_id": "yuri",
+          "speaker_id": "momoka",
+          "role": "Gt.",
+          "character_zh": "河原木桃香",
+          "character_jp": "河原木桃香",
+          "character_stage": "河原木桃香",
+          "image_color": "#44BBFF",
+          "aliases": ["momoka", "河原木桃香", "桃香", "夕莉", "yuri"]
+        },
+        {
+          "va_id": "mirei",
+          "speaker_id": "subaru",
+          "role": "Dr.",
+          "character_zh": "安和昴",
+          "character_jp": "安和すばる",
+          "character_stage": "安和すばる",
+          "image_color": "#44CC77",
+          "aliases": ["subaru", "安和昴", "安和すばる", "昴", "美怜", "mirei"]
+        },
+        {
+          "va_id": "natsu",
+          "speaker_id": "tomo",
+          "role": "Key.",
+          "character_zh": "海老冢智",
+          "character_jp": "海老塚智",
+          "character_stage": "海老塚智",
+          "image_color": "#FF66AA",
+          "aliases": ["tomo", "海老冢智", "海老塚智", "智", "凪都", "natsu"]
+        },
+        {
+          "va_id": "shuri",
+          "speaker_id": "rupa",
+          "role": "Ba.",
+          "character_zh": "卢帕",
+          "character_jp": "ルパ",
+          "character_stage": "ルパ",
+          "image_color": "#FFCC33",
+          "aliases": ["rupa", "卢帕", "鲁帕", "ルパ", "朱李", "shuri"]
+        }
+      ]
+    }
+  }
+}

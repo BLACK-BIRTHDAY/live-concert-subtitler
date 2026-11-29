@@ -1,0 +1,922 @@
+{
+  "band": "raise_a_suilen",
+  "updated_at": "2026-11-26 11:51:20",
+  "source_concerts": [
+    "RAISE A SUILEN 2DAYS LIVE「RUMBLEHEADZ」",
+    "RAISE A SUILEN LIVE 2025「REBEL SOUNDWAVE」"
+  ],
+  "members": [
+    {
+      "role": "Vo. & Ba.",
+      "cast_jp": "Raychell",
+      "cast_kana": "レイチェル",
+      "cast_zh": "Raychell",
+      "cast_nicknames": [
+        {
+          "jp": "チェル",
+          "zh": "Chel"
+        },
+        {
+          "jp": "チェルさん",
+          "zh": "Chel桑"
+        },
+        {
+          "jp": "チェル姉",
+          "zh": "Chel姐"
+        },
+        {
+          "jp": "レイチェルさん",
+          "zh": "Raychell桑"
+        }
+      ],
+      "character_stage": "LAYER",
+      "character_stage_kana": "レイヤ",
+      "character_full_jp": "和奏レイ",
+      "character_full_kana": "わかな れい",
+      "character_full_zh": "和奏瑞依",
+      "image_color": "#FF2E4D",
+      "mc_style_notes": "乐队主唱兼核心MC带动者，常用热血摇滚口吻煽动全场（お前ら / 声出していけ / ブチ上げていけ / ありがとう）；MC2由其代表全体致谢，MC3绕场逐一回应看台粉丝应援毛巾"
+    },
+    {
+      "role": "Gt.",
+      "cast_jp": "小原莉子",
+      "cast_kana": "こはら りこ",
+      "cast_zh": "小原莉子",
+      "cast_nicknames": [
+        {
+          "jp": "りこぴん",
+          "zh": "Rikopin"
+        },
+        {
+          "jp": "リコピン",
+          "zh": "Rikopin"
+        },
+        {
+          "jp": "りこちゃん",
+          "zh": "莉子酱"
+        },
+        {
+          "jp": "りこさん",
+          "zh": "莉子桑"
+        }
+      ],
+      "character_stage": "LOCK",
+      "character_stage_kana": "ロック",
+      "character_full_jp": "朝日六花",
+      "character_full_kana": "あさひ ろっか",
+      "character_full_zh": "朝日六花",
+      "image_color": "#AAEE22",
+      "mc_style_notes": "吉他手，偶尔带关西腔/直爽口吻，舞台上常有吉他Solo与甩头互动；MC1谈及本次3首新披露曲目（HOWLING AMBITION / VIVID FIRST TIME / 第六感）排练与现场反响"
+    },
+    {
+      "role": "Dr.",
+      "cast_jp": "夏芽",
+      "cast_kana": "なつめ",
+      "cast_zh": "夏芽",
+      "cast_nicknames": [
+        {
+          "jp": "なつぽよ",
+          "zh": "夏芽（Natsupoyo）"
+        },
+        {
+          "jp": "ナツポヨ",
+          "zh": "Natsupoyo"
+        },
+        {
+          "jp": "なっちゃん",
+          "zh": "小夏"
+        },
+        {
+          "jp": "なつめちゃん",
+          "zh": "夏芽酱"
+        }
+      ],
+      "character_stage": "MASKING",
+      "character_stage_kana": "マスキング",
+      "character_full_jp": "佐藤ますき",
+      "character_full_kana": "さとう ますき",
+      "character_full_zh": "佐藤益木",
+      "image_color": "#EEBB00",
+      "mc_style_notes": "鼓手，台风豪爽帅气，MC中常用大姐头式爽朗语气与粉丝互动；MC1感叹自GALAXY to GALAXY后重返有明体育馆的广阔空间"
+    },
+    {
+      "role": "Key.",
+      "cast_jp": "倉知玲鳳",
+      "cast_kana": "くらち れお",
+      "cast_zh": "仓知玲凤",
+      "cast_nicknames": [
+        {
+          "jp": "れおち",
+          "zh": "玲凤（Reochi）"
+        },
+        {
+          "jp": "れおちゃん",
+          "zh": "玲凤酱"
+        },
+        {
+          "jp": "レオちゃん",
+          "zh": "玲凤酱"
+        },
+        {
+          "jp": "くらち",
+          "zh": "仓知"
+        }
+      ],
+      "character_stage": "PAREO",
+      "character_stage_kana": "パレオ",
+      "character_full_jp": "鳰原れおな",
+      "character_full_kana": "にゅうばら れおな",
+      "character_full_zh": "鳰原令王那",
+      "image_color": "#FF88CC",
+      "mc_style_notes": "键盘手，表演兼具元气与爆发力（背面弹琴、Two-step、键盘Solo），MC发言元气真挚感性；MC1负责介绍本次全新红黑配色舞台服装并带领大家原地转圈展示细节"
+    },
+    {
+      "role": "DJ",
+      "cast_jp": "紡木吏佐",
+      "cast_kana": "つむぎ りさ",
+      "cast_zh": "纺木吏佐",
+      "cast_nicknames": [
+        {
+          "jp": "つむつむ",
+          "zh": "纺纺（Tsumutsumu）"
+        },
+        {
+          "jp": "つむぎ",
+          "zh": "纺木"
+        },
+        {
+          "jp": "つむちゃん",
+          "zh": "纺酱"
+        },
+        {
+          "jp": "チュチュ様",
+          "zh": "CHU²大人"
+        }
+      ],
+      "character_stage": "CHU²",
+      "character_stage_kana": "チュチュ",
+      "character_full_jp": "珠手ちゆ",
+      "character_full_kana": "たまで ちゆ",
+      "character_full_zh": "珠手知由",
+      "image_color": "#00E5FF",
+      "mc_style_notes": "DJ兼Rap/煽动担当，中英文混杂、活力十足、语速快，常与观众互动搞怪（DAY1 MC中曾把BIBIBABI嘴瓢成BILIBILIBILI）；MC1感想提及久违的本篇无MC一口气冲刺与「解放声音的仪式」"
+    }
+  ],
+  "asr_homophone_traps_rule11": [
+    {
+      "wrong_asr_examples": [
+        "父",
+        "ちち",
+        "チューチュー",
+        "小啾啾",
+        "小兔兔"
+      ],
+      "correct_jp": "チュチュ / CHU²",
+      "correct_zh": "CHU²",
+      "notes": "最高频同音坑！CHU²读作チュチュ，极易被识别为「父」或「チュー」"
+    },
+    {
+      "wrong_asr_examples": [
+        "パリオ",
+        "パライオ",
+        "バレオ",
+        "帕莱奥"
+      ],
+      "correct_jp": "パレオ / PAREO",
+      "correct_zh": "PAREO",
+      "notes": "PAREO键盘手角色名"
+    },
+    {
+      "wrong_asr_examples": [
+        "亮",
+        "りょう",
+        "レオ"
+      ],
+      "correct_jp": "玲鳳（れお）/ 倉知玲鳳",
+      "correct_zh": "仓知玲凤 / 玲凤",
+      "notes": "れお极易被听写成「亮」或「レオ」"
+    },
+    {
+      "wrong_asr_examples": [
+        "夏目",
+        "なつめ（汉字误写）"
+      ],
+      "correct_jp": "夏芽（なつめ）",
+      "correct_zh": "夏芽",
+      "notes": "鼓手艺名是「夏芽」而非「夏目」"
+    },
+    {
+      "wrong_asr_examples": [
+        "マスキー",
+        "驱动面具"
+      ],
+      "correct_jp": "ドラム・マスキング役 / MASKING",
+      "correct_zh": "鼓手·MASKING 饰演者",
+      "notes": "自我介绍「ドラム、マスキング役の夏芽です」"
+    },
+    {
+      "wrong_asr_examples": [
+        "ラック",
+        "摇滚役",
+        "理子"
+      ],
+      "correct_jp": "ギター・ロック役の小原莉子 / LOCK",
+      "correct_zh": "吉他手·LOCK 饰演者小原莉子",
+      "notes": "「ロック」是角色名LOCK而非摇滚；小原莉子是「莉子」非「理子」"
+    },
+    {
+      "wrong_asr_examples": [
+        "レーザー",
+        "レイザー",
+        "ラスト",
+        "Raise Above",
+        "雷泽",
+        "雷声"
+      ],
+      "correct_jp": "RAISE A SUILEN / ラス / レイヤ",
+      "correct_zh": "RAISE A SUILEN / RAS / LAYER",
+      "notes": "「RAS（ラス）」「レイヤ」「RAISE A SUILEN」极易被误识别为「ラスト」「レーザー」"
+    },
+    {
+      "wrong_asr_examples": [
+        "表意",
+        "ひょうい"
+      ],
+      "correct_jp": "憑依（ひょうい）",
+      "correct_zh": "凭依",
+      "notes": "R·I·O·T及舞台表达高频词"
+    },
+    {
+      "wrong_asr_examples": [
+        "水平沙浪",
+        "レベルサウンド"
+      ],
+      "correct_jp": "REBEL SOUNDWAVE（レベル サウンドウェーブ）",
+      "correct_zh": "REBEL SOUNDWAVE",
+      "notes": "本次公演标题"
+    },
+    {
+      "wrong_asr_examples": [
+        "ガルガル",
+        "ガラガラ",
+        "Galagala"
+      ],
+      "correct_jp": "GALAXY to GALAXY",
+      "correct_zh": "GALAXY to GALAXY",
+      "notes": "2023年4月Roselia×RAS有明体育馆双人演唱会简称"
+    },
+    {
+      "wrong_asr_examples": [
+        "ナシさん",
+        "月と無",
+        "トゲアリ"
+      ],
+      "correct_jp": "トゲナシトゲアリ / トゲトゲ",
+      "correct_zh": "TOGENASHI TOGEARI / 无刺有刺",
+      "notes": "12月对邦对手（Girls Band Cry真人乐队）"
+    },
+    {
+      "wrong_asr_examples": [
+        "ロゼリアさん",
+        "罗泽莉亚"
+      ],
+      "correct_jp": "Roseliaさん",
+      "correct_zh": "Roselia",
+      "notes": "次日（6/15）在同场馆有明体育馆举办「Sei stark」"
+    },
+    {
+      "wrong_asr_examples": [
+        "ポケモン",
+        "ポピパ",
+        "宝可梦"
+      ],
+      "correct_jp": "Poppin'Party / ポピパさん",
+      "correct_zh": "Poppin'Party / Popipa",
+      "notes": "Curtain Call中提及Poppin'Party日本武道馆10周年公演"
+    },
+    {
+      "wrong_asr_examples": [
+        "感叹号高地",
+        "惊叹高地"
+      ],
+      "correct_jp": "EXCLAMATION HIGHLAND",
+      "correct_zh": "EXCLAMATION HIGHLAND",
+      "notes": "2023年富士急专场毛巾名"
+    },
+    {
+      "wrong_asr_examples": [
+        "创世纪",
+        "勇敢新世界"
+      ],
+      "correct_jp": "Genesis / Brave New World",
+      "correct_zh": "Genesis / Brave New World",
+      "notes": "2018-2019早期公演毛巾名"
+    },
+    {
+      "wrong_asr_examples": [
+        "保罗",
+        "索尔罗阿",
+        "OverKey",
+        "Second Drive",
+        "Band and Earth"
+      ],
+      "correct_jp": "SOUL ROAR / OVERKILL / THE SECOND / Heaven and Earth",
+      "correct_zh": "SOUL ROAR / OVERKILL / Heaven and Earth",
+      "notes": "Curtain Call毛巾点名高频历史LIVE名，务必对照legacy_lives_for_towel_callouts核实"
+    }
+  ],
+  "band_terms_and_catchphrases": [
+    {
+      "jp": "RAISE A SUILEN",
+      "reading": "レイズ ア スイレン",
+      "zh": "RAISE A SUILEN",
+      "notes": "简称 RAS（ラス）"
+    },
+    {
+      "jp": "RAS",
+      "reading": "ラス",
+      "zh": "RAS",
+      "notes": "RAISE A SUILEN 官方简称"
+    },
+    {
+      "jp": "We are RAISE A SUILEN!",
+      "zh": "We are RAISE A SUILEN!",
+      "notes": "招牌宣言，保留英文或酌情译"
+    },
+    {
+      "jp": "Change the world",
+      "zh": "改变世界 / Change the world",
+      "notes": "RAS 乐队核心口号"
+    },
+    {
+      "jp": "バンドリーマー",
+      "zh": "邦邦人 / BanG Dreamer",
+      "notes": "BanG Dream! 粉丝统称，视语境译为「邦邦人」或「BanG Dreamer」"
+    },
+    {
+      "jp": "HEADZ / ヘッズ",
+      "zh": "HEADZ / 乐迷们",
+      "notes": "本次 LIVE 标题「RUMBLEHEADZ」中对乐迷/邦邦人的称呼"
+    },
+    {
+      "jp": "マイメン",
+      "zh": "铁哥们 / 伙计们 / My men",
+      "notes": "RAS（尤以CHU²/Raychell及Bad Kids All Bet歌词中）对粉丝的亲切称呼"
+    },
+    {
+      "jp": "お前ら",
+      "zh": "你们这帮家伙 / 各位",
+      "notes": "摇滚现场热血称呼，不带贬义，可译为「你们」「全场各位」"
+    },
+    {
+      "jp": "立川 / 立川ステージガーデン",
+      "zh": "立川 / 立川舞台花园",
+      "notes": "本次公演场地 TACHIKAWA STAGE GARDEN"
+    },
+    {
+      "jp": "アリーナ / 2階 / 3階 / バルコニー",
+      "zh": "内场站席 / 二楼 / 三楼 / 看台",
+      "notes": "场馆分层互动称呼"
+    },
+    {
+      "jp": "配信のみんな / 画面の向こう",
+      "zh": "看直播的各位 / 屏幕那头的各位",
+      "notes": "e-plus / Bilibili 线上直播观众"
+    },
+    {
+      "jp": "ブチ上げていけ / ブチ上がれ",
+      "zh": "给我燃起来 / 嗨爆全场",
+      "notes": "RAS 现场高频煽动词"
+    },
+    {
+      "jp": "声出していけ / もっと声聴かせて",
+      "zh": "放声喊出来 / 让我听见更大的声音",
+      "notes": "现场呼喊互动"
+    },
+    {
+      "jp": "かかってこい",
+      "zh": "放马过来吧",
+      "notes": "摇滚挑衅煽动，尤见于 HELL! or HELL? 前"
+    },
+    {
+      "jp": "全力で地獄に行こうか",
+      "zh": "全力冲向地狱吧",
+      "notes": "Raychell 在 DAY2 M13「HELL! or HELL?」前经典煽动台词"
+    },
+    {
+      "jp": "みんなで頭回そうか / ヘドバン",
+      "zh": "大家一起甩头吧 / 甩头",
+      "notes": "Headbanging 甩头互动，见于 A DECLARATION OF ××× 等"
+    },
+    {
+      "jp": "ツーステ / ツーステップ",
+      "zh": "Two-step / 滑步",
+      "notes": "摇滚现场步伐"
+    },
+    {
+      "jp": "アンコール",
+      "zh": "安可",
+      "notes": "Encore"
+    },
+    {
+      "jp": "日替わり / セトリ / セットリスト",
+      "zh": "日替曲 / 歌单",
+      "notes": "DAY1 与 DAY2 有4首日替曲及大幅曲顺变动"
+    },
+    {
+      "jp": "ノンストップ",
+      "zh": "不间断连唱",
+      "notes": "RAS 演出标志性风格"
+    },
+    {
+      "jp": "音楽で殴り合う",
+      "zh": "用音乐正面互殴 / 用音乐硬碰硬",
+      "notes": "RUMBLEHEADZ 公演官方核心概念"
+    },
+    {
+      "jp": "5人で1つ",
+      "zh": "五人一体",
+      "notes": "呼应新曲 FIVE as ONE 主题"
+    },
+    {
+      "jp": "We are RAISE A SUILEN!",
+      "zh": "We are RAISE A SUILEN!",
+      "notes": "招牌宣言，保留英文"
+    },
+    {
+      "jp": "バンドリーマー",
+      "zh": "邦邦人 / BanG Dreamer",
+      "notes": "BanG Dream! 粉丝统称"
+    },
+    {
+      "jp": "マイメン",
+      "zh": "铁哥们 / 伙计们 / My men",
+      "notes": "RAS对粉丝的亲切称呼"
+    },
+    {
+      "jp": "お前ら",
+      "zh": "你们这帮家伙 / 全场各位",
+      "notes": "摇滚现场热血称呼，不带贬义"
+    },
+    {
+      "jp": "アリーナ / 2階 / 3階 / 4階 / 関係者席",
+      "zh": "内场 / 二楼 / 三楼 / 四楼 / 相关人员席",
+      "notes": "有明体育馆分层互动称呼"
+    },
+    {
+      "jp": "配信のみんな / 画面の向こう",
+      "zh": "看直播的各位 / 屏幕那头的各位",
+      "notes": "e+ 线上直播观众"
+    },
+    {
+      "jp": "声出していけ / 声出せんのか",
+      "zh": "放声喊出来 / 能喊出声吗",
+      "notes": "现场呼喊互动"
+    },
+    {
+      "jp": "地獄の底まで行こうか",
+      "zh": "一起冲向地狱深渊吧",
+      "notes": "M03「HELL! or HELL?」前Raychell经典煽动台词"
+    },
+    {
+      "jp": "ヘドバン / 頭回そうか",
+      "zh": "甩头 / 一起甩头吧",
+      "notes": "Headbanging 互动"
+    },
+    {
+      "jp": "本編MCなし / ノンストップ",
+      "zh": "本篇无MC / 不间断连唱",
+      "notes": "本次公演概念亮点"
+    }
+  ],
+  "sections": {
+    "staff_and_franchise": [
+      {
+        "jp": "BanG Dream! / バンドリ！",
+        "zh": "BanG Dream!",
+        "notes": "企划总称，2025年2月28日迎来10周年"
+      },
+      {
+        "jp": "ガルパ / バンドリ！ ガールズバンドパーティ！",
+        "zh": "Garupa / BanG Dream! 少女乐团派对！",
+        "notes": "手游名称"
+      },
+      {
+        "jp": "ブシロード / ブシロードミュージック",
+        "zh": "武士道 / Bushiroad Music",
+        "notes": "主办与唱片厂牌"
+      },
+      {
+        "jp": "Elements Garden / エレガ",
+        "zh": "Elements Garden",
+        "notes": "音乐制作团队"
+      },
+      {
+        "jp": "織田あすか",
+        "zh": "织田明日香",
+        "notes": "Elements Garden 作词家，本场20首全曲作词"
+      },
+      {
+        "jp": "上松範康",
+        "zh": "上松范康",
+        "notes": "Elements Garden 代表、作曲家"
+      },
+      {
+        "jp": "菊田大介",
+        "zh": "菊田大介",
+        "notes": "Elements Garden 作曲/编曲家"
+      },
+      {
+        "jp": "藤田淳平",
+        "zh": "藤田淳平",
+        "notes": "Elements Garden 作曲/编曲家"
+      },
+      {
+        "jp": "藤間仁",
+        "zh": "藤间仁",
+        "notes": "Elements Garden 作曲/编曲家"
+      },
+      {
+        "jp": "日高勇輝",
+        "zh": "日高勇辉",
+        "notes": "Elements Garden 作曲/编曲家"
+      },
+      {
+        "jp": "ハタサトシ",
+        "zh": "秦聪（Hata Satoshi）",
+        "notes": "官方现场摄影师"
+      },
+      {
+        "jp": "+core",
+        "zh": "+core 团队",
+        "notes": "XY inc. 随行体能/舞台训练团队"
+      },
+      {
+        "jp": "スタッフさん / スタッフの皆さん",
+        "zh": "工作人员们",
+        "notes": "MC致谢常见词（DAY2末段Raychell甚至号召工作人员一起大合唱DRIVE US CRAZY）"
+      },
+      {
+        "jp": "BanG Dream! / バンドリ！",
+        "zh": "BanG Dream!",
+        "notes": "企划总称，2025年迎来10周年"
+      },
+      {
+        "jp": "バンドリ！10周年",
+        "zh": "BanG Dream! 10周年",
+        "notes": "MC2中Raychell感谢在10周年这一特别年份登上大舞台"
+      },
+      {
+        "jp": "ガルパ / バンドリ！ ガールズバンドパーティ！",
+        "zh": "Garupa / BanG Dream! 少女乐团派对！",
+        "notes": "手游名称（2025年3月迎来8周年）"
+      },
+      {
+        "jp": "Elements Garden / エレガ",
+        "zh": "Elements Garden",
+        "notes": "核心音乐制作团队"
+      },
+      {
+        "jp": "Spirit Garden",
+        "zh": "Spirit Garden",
+        "notes": "Sacred world 作词名义"
+      },
+      {
+        "jp": "織田あすか",
+        "zh": "织田明日香",
+        "notes": "Elements Garden 作词家"
+      },
+      {
+        "jp": "都丸椋太",
+        "zh": "都丸椋太",
+        "notes": "Elements Garden 编曲家（-N-E-M-E-S-I-S-）"
+      },
+      {
+        "jp": "近藤世真",
+        "zh": "近藤世真",
+        "notes": "Elements Garden 编曲家（第六感 Cover）"
+      },
+      {
+        "jp": "Reol / Giga",
+        "zh": "Reol / Giga",
+        "notes": "「第六感」原唱及词曲作者"
+      },
+      {
+        "jp": "スタッフさん / スタッフの皆さん",
+        "zh": "工作人员们",
+        "notes": "MC2/MC3致谢对象"
+      }
+    ],
+    "rumbleheadz_announcements_and_events": [
+      {
+        "jp": "14th Single「‘FIGHT’ ADDICT」",
+        "zh": "第14张单曲《‘FIGHT’ ADDICT》",
+        "notes": "2025年11月12日（公演3天前）发售，收录 ‘FIGHT’ ADDICT / FIVE as ONE / Drown Out the Noise and Push Through the Trash，限定盘BD收录「REBEL SOUNDWAVE」"
+      },
+      {
+        "jp": "BIBIBABI BRAVER",
+        "zh": "BIBIBABI BRAVER",
+        "notes": "当时仅在Garupa配信中的新曲（活动「Trick&Trap！」），于RUMBLEHEADZ首次现场披露；后收录于2026年11月4日发售的16th Single「I AM WHO I AM」"
+      },
+      {
+        "jp": "15th Single（2026年春リリース決定）",
+        "zh": "第15张单曲（2026年春季发售决定）",
+        "notes": "RUMBLEHEADZ 现场公布的新情报，同时宣布将收录本次「RUMBLEHEADZ」映像（后定名「WHAT AN EXPLOSION」，2026年6月10日发售）"
+      },
+      {
+        "jp": "Fear, and Loathing in Las Vegas / ベガス",
+        "zh": "Fear, and Loathing in Las Vegas",
+        "notes": "日本电子核乐队，为RAS提供第二弹合作曲，并将于2026年1月举办双人专场「Drown Out the Noise」"
+      },
+      {
+        "jp": "Drown Out the Noise and Push Through the Trash",
+        "zh": "Drown Out the Noise and Push Through the Trash",
+        "notes": "Fear, and Loathing in Las Vegas 提供曲第2弹，收录于14th Single；RUMBLEHEADZ现场宣布MV制作决定并先行公开MV插图"
+      },
+      {
+        "jp": "RAISE A SUILEN×トゲナシトゲアリ「RAISE MY CATHARSIS」",
+        "zh": "RAISE A SUILEN×无刺有刺「RAISE MY CATHARSIS」",
+        "notes": "2025年12月7日于京王アリーナ TOKYO（武藏野之森综合体育广场）举办的对邦演唱会；トゲナシトゲアリ常简称「トゲトゲ」"
+      },
+      {
+        "jp": "京王アリーナ TOKYO",
+        "zh": "京王体育馆 TOKYO",
+        "notes": "原名武藏野之森综合体育广场，12/7对邦场馆"
+      },
+      {
+        "jp": "RAISE A SUILEN×Fear, and Loathing in Las Vegas「Drown Out the Noise」",
+        "zh": "RAISE A SUILEN×Fear, and Loathing in Las Vegas「Drown Out the Noise」",
+        "notes": "2026年1月举办的双乐队专场"
+      },
+      {
+        "jp": "REBEL SOUNDWAVE",
+        "zh": "REBEL SOUNDWAVE",
+        "notes": "2025年6月14日有明体育馆单日专场（收录于14th Single限定盘BD）"
+      },
+      {
+        "jp": "PANDEMONIUM",
+        "zh": "PANDEMONIUM",
+        "notes": "RAISE A SUILEN ZEPP TOUR 2024-2025「PANDEMONIUM」"
+      },
+      {
+        "jp": "REVELATION",
+        "zh": "REVELATION",
+        "notes": "幕间VJ Remix使用的RAS曲目/专辑（Mini Album「REVELATION」）"
+      },
+      {
+        "jp": "カードファイト!! ヴァンガード Divinez デラックス決勝編",
+        "zh": "卡片战斗先导者 Divinez DELUXE 决胜篇",
+        "notes": "‘FIGHT’ ADDICT 担任其片尾曲（ED）"
+      },
+      {
+        "jp": "ライブ打ち上げガチャ / ステージチャレンジ「特別」",
+        "zh": "演唱会庆功抽卡 / 舞台挑战「特别」",
+        "notes": "Garupa 游戏内联动纪念活动"
+      },
+      {
+        "jp": "JR東海 presents 出発進行！バンドリ！10周年記念トークジャーニー！",
+        "zh": "JR东海呈现 出发进行！BanG Dream! 10周年纪念谈话之旅！",
+        "notes": "2025年11月-2026年1月巡回脱口秀活动，2026年1月25日东京公演由纺木吏佐参演"
+      },
+      {
+        "jp": "オーディオ・ビジュアルフェア",
+        "zh": "音像制品联动特典活动",
+        "notes": "RAISE A SUILEN×Roselia 2026年日历卡特典活动"
+      },
+      {
+        "jp": "バンドリ！10周年 / BanG Dream! 10th Anniversary LIVE",
+        "zh": "BanG Dream! 10周年 / 10周年纪念演唱会",
+        "notes": "企划10周年纪念相关提及"
+      }
+    ],
+    "song_titles_for_mc_recognition": [
+      "‘FIGHT’ ADDICT",
+      "Invincible Fighter",
+      "SOUL SOLDIER",
+      "DEAD HEAT BEAT",
+      "BIBIBABI BRAVER",
+      "THE WAY OF LIFE",
+      "V.I.P MONSTER",
+      "VIVID FIRST TIME",
+      "REIGNING",
+      "FIVE as ONE",
+      "HOWLING AMBITION",
+      "JUST THE WAY I AM",
+      "HELL! or HELL?",
+      "A DECLARATION OF ×××",
+      "Bad Kids All Bet",
+      "DRIVE US CRAZY",
+      "UNSTOPPABLE",
+      "OUTSIDER RODEO",
+      "!NVADE SHOW!",
+      "EXPOSE ‘Burn out!!!’",
+      "R·I·O·T",
+      "Drown Out the Noise and Push Through the Trash",
+      "-N-E-M-E-S-I-S-",
+      "BATTLE CRY",
+      "Apocalypse",
+      "Sacred world",
+      "第六感"
+    ],
+    "rebel_soundwave_specific_terms": [
+      {
+        "jp": "REBEL SOUNDWAVE",
+        "reading": "レベル サウンドウェーブ",
+        "zh": "REBEL SOUNDWAVE",
+        "notes": "本次2025年6月14日有明体育馆单独公演标题（意为「叛逆声浪」）"
+      },
+      {
+        "jp": "叛逆の音",
+        "reading": "はんぎゃくのおと",
+        "zh": "叛逆之音",
+        "notes": "官方碟报与MC1核心关键词"
+      },
+      {
+        "jp": "REBEL is coming",
+        "zh": "REBEL is coming",
+        "notes": "舞台LED章节卡1（Opening → M01–M03）"
+      },
+      {
+        "jp": "Audionemia",
+        "zh": "Audionemia",
+        "notes": "舞台LED章节卡2（Interlude 1 → M04–M06）；造词 audio + -nemia，象征被封印声音的世界"
+      },
+      {
+        "jp": "Resonance Outbreak",
+        "zh": "Resonance Outbreak",
+        "notes": "舞台LED章节卡3（Interlude 2 → M07–M09）"
+      },
+      {
+        "jp": "Sonic Uprising",
+        "zh": "Sonic Uprising",
+        "notes": "舞台LED章节卡4（Interlude 3 → M10–M13）"
+      },
+      {
+        "jp": "音を封じられた世界",
+        "zh": "声音被封印的世界",
+        "notes": "MC1中Raychell揭晓的本次演唱会隐藏世界观"
+      },
+      {
+        "jp": "音を解放しよう / 解放の儀式",
+        "zh": "解放声音吧 / 解放仪式",
+        "notes": "M13 VIVID FIRST TIME前煽动台词及MC1纺木吏佐提及"
+      },
+      {
+        "jp": "有明アリーナ",
+        "reading": "ありあけアリーナ",
+        "zh": "有明体育馆（Ariake Arena）",
+        "notes": "本次演出场地，4层看台（アリーナ / 2階 / 3階 / 4階）"
+      },
+      {
+        "jp": "赤い衣装 / 赤と黒の衣装",
+        "zh": "红色演出服 / 红黑配色新演出服",
+        "notes": "本次公演初披露的新服装，MC1中PAREO带头转圈展示"
+      },
+      {
+        "jp": "GALAXY to GALAXY",
+        "zh": "GALAXY to GALAXY",
+        "notes": "2023年4月29-30日 Roselia×RAS 合同公演，同样在有明体育馆举办；MC1中夏芽提及久违回归此地"
+      },
+      {
+        "jp": "Sei stark",
+        "reading": "ザイ シュタルク",
+        "zh": "Sei stark",
+        "notes": "次日2025年6月15日在有明体育馆举办的Roselia单独公演；MC3中Raychell提及「明日はRoseliaさんのライブ」"
+      },
+      {
+        "jp": "トゲナシトゲアリ / トゲトゲ",
+        "zh": "TOGENASHI TOGEARI / 无刺有刺",
+        "notes": "《Girls Band Cry》真人乐队，2025年12月7日于京王体育馆TOKYO举办对邦「RAISE MY CATHARSIS」（挑衅VTR被BD剪去，但MC3尾声仍有提及）"
+      },
+      {
+        "jp": "11月の単独2DAYS / RUMBLEHEADZ",
+        "zh": "11月的双日专场演唱会",
+        "notes": "当场发表的2025年11月15-16日立川2DAYS专场（后定名「RUMBLEHEADZ」），MC3尾声提及"
+      },
+      {
+        "jp": "Poppin'Party / ポピパさんの日本武道館",
+        "zh": "Poppin'Party的日本武道馆公演",
+        "notes": "2025年5月26日举办的Poppin'Party 10周年武道馆公演「ホシノコドウ」；MC3中成员赞叹并憧憬RAS未来迎来10周年"
+      },
+      {
+        "jp": "13th Single「HOWLING AMBITION」",
+        "zh": "第13张单曲《HOWLING AMBITION》",
+        "notes": "2025年6月11日（公演3天前）发售，收录 HOWLING AMBITION / VIVID FIRST TIME"
+      },
+      {
+        "jp": "夢限大みゅーたいぷ / ゆめみた",
+        "zh": "梦限大Mewtype",
+        "notes": "本场暖场嘉宾之一（未收录于BD）"
+      },
+      {
+        "jp": "近畿大学附属高等学校 E.S.S.S.",
+        "zh": "近畿大学附属高中 E.S.S.S.",
+        "notes": "第4届全国高中轻音大赛冠军、本场暖场嘉宾之一（未收录于BD）"
+      }
+    ],
+    "legacy_lives_for_towel_callouts": [
+      {
+        "jp": "THE THIRD(仮) 1st / 2nd LIVE",
+        "year": 2018,
+        "zh": "THE THIRD(暂) 1st/2nd LIVE",
+        "notes": "改名RAISE A SUILEN前的初期演出"
+      },
+      {
+        "jp": "Brave New World",
+        "year": 2018,
+        "zh": "Brave New World",
+        "notes": "BanG Dream! 6th☆LIVE Day1（2018-12-07 两国国技馆），MC3点名"
+      },
+      {
+        "jp": "Genesis",
+        "year": 2019,
+        "zh": "Genesis",
+        "notes": "BanG Dream! 7th☆LIVE Day2（2019-02-22 日本武道馆），MC3点名"
+      },
+      {
+        "jp": "Heaven and Earth",
+        "year": 2019,
+        "zh": "Heaven and Earth",
+        "notes": "2019-07-13/14 神户世界纪念馆，MC3点名"
+      },
+      {
+        "jp": "THE CREATION ～We are RAISE A SUILEN～",
+        "year": 2019,
+        "zh": "THE CREATION",
+        "notes": "2019-12-29 LINE CUBE SHIBUYA"
+      },
+      {
+        "jp": "Rausch und/and Craziness / Craziness",
+        "year": "2019-2021",
+        "zh": "Rausch und/and Craziness / Craziness",
+        "notes": "与Roselia合同公演及静冈Ecopa单独追加公演"
+      },
+      {
+        "jp": "THE DEPTHS",
+        "year": 2020,
+        "zh": "THE DEPTHS",
+        "notes": "BanG Dream! 8th☆LIVE Day2（富士急乐园）"
+      },
+      {
+        "jp": "BE LIGHT",
+        "year": 2021,
+        "zh": "BE LIGHT",
+        "notes": "RAISE A SUILEN ZEPP TOUR 2021"
+      },
+      {
+        "jp": "Mythology / Mythology Chapter 2",
+        "year": "2021-2022",
+        "zh": "Mythology",
+        "notes": "与Morfonica合同公演"
+      },
+      {
+        "jp": "Repaint",
+        "year": 2022,
+        "zh": "Repaint",
+        "notes": "2022-02-07 Zepp DiverCity（嘉宾Fear, and Loathing in Las Vegas）"
+      },
+      {
+        "jp": "OVERKILL",
+        "year": 2022,
+        "zh": "OVERKILL",
+        "notes": "2022-06-19 富士急乐园，MC3点名"
+      },
+      {
+        "jp": "SOUL ROAR",
+        "year": 2022,
+        "zh": "SOUL ROAR",
+        "notes": "BanG Dream! 10th☆LIVE Day4（2022-09-25 有明体育馆），MC3点名"
+      },
+      {
+        "jp": "EXCLAMATION HIGHLAND",
+        "year": 2023,
+        "zh": "EXCLAMATION HIGHLAND",
+        "notes": "2023-05-28 富士急乐园，MC3点名"
+      },
+      {
+        "jp": "GALAXY to GALAXY",
+        "year": 2023,
+        "zh": "GALAXY to GALAXY",
+        "notes": "2023-04-29/30 Roselia×RAS有明体育馆，MC1提及"
+      },
+      {
+        "jp": "REVEAL",
+        "year": 2023,
+        "zh": "REVEAL",
+        "notes": "BanG Dream! 12th☆LIVE Day3（2023-11-05 东京花园剧场）"
+      },
+      {
+        "jp": "ESSENTIALS",
+        "year": 2024,
+        "zh": "ESSENTIALS",
+        "notes": "2024-06-15/16 东京花园剧场"
+      },
+      {
+        "jp": "PANDEMONIUM",
+        "year": "2024-2025",
+        "zh": "PANDEMONIUM",
+        "notes": "ZEPP TOUR 2024-2025"
+      }
+    ]
+  }
+}

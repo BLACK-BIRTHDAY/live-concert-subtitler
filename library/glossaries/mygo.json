@@ -1,0 +1,875 @@
+{
+  "band": "mygo",
+  "updated_at": "2026-11-27 21:30:33",
+  "source_concerts": [
+    "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」Yokohama DAY1 (2026-07-18)",
+    "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」Yokohama DAY2 (2026-07-19)"
+  ],
+  "standardized_names_rule": "Throughout all subtitles and Speaker_Tags, use Simplified Chinese: 高松灯 / 千早爱音 / 要乐奈 / 长崎爽世 / 椎名立希; VAs: 羊宫妃那 / 立石凛 / 青木阳菜 / 小日向美香 / 林鼓子.",
+  "members": [
+    {
+      "speaker_id": "tomori",
+      "role": "Vo.",
+      "cast_jp": "羊宮妃那",
+      "cast_kana": "ようみや ひな",
+      "cast_zh": "羊宫妃那",
+      "cast_nicknames": [
+        {
+          "jp": "ようちゃん",
+          "zh": "小羊 / 羊酱"
+        },
+        {
+          "jp": "羊ちゃん",
+          "zh": "小羊"
+        },
+        {
+          "jp": "ひなちゃん",
+          "zh": "妃那酱"
+        },
+        {
+          "jp": "ようみん",
+          "zh": "羊铭"
+        }
+      ],
+      "character_stage": "高松燈",
+      "character_stage_kana": "ともり",
+      "character_full_jp": "高松燈",
+      "character_full_kana": "たかまつ ともり",
+      "character_full_zh": "高松灯",
+      "character_nicknames": [
+        {
+          "jp": "燈ちゃん",
+          "zh": "小灯"
+        },
+        {
+          "jp": "ともりん",
+          "zh": "灯铃 / 小灯"
+        }
+      ],
+      "image_color": "#77BBDD",
+      "mc_style_notes": "主唱，声线柔和清澈带青涩与真诚感；常以角色「高松灯」口吻进行开场/幕间诗意独白（朗読）及曲前真挚发言，安可MC后半切换到声优羊宫妃那温和感性的致辞。"
+    },
+    {
+      "speaker_id": "anon",
+      "role": "Gt.",
+      "cast_jp": "立石凛",
+      "cast_kana": "たていし りん",
+      "cast_zh": "立石凛",
+      "cast_nicknames": [
+        {
+          "jp": "りんちゃん",
+          "zh": "凛酱"
+        },
+        {
+          "jp": "りんりん",
+          "zh": "凛凛"
+        },
+        {
+          "jp": "りっちゃん",
+          "zh": "小凛"
+        }
+      ],
+      "character_stage": "千早愛音",
+      "character_stage_kana": "あのん",
+      "character_full_jp": "千早愛音",
+      "character_full_kana": "ちはや あのん",
+      "character_full_zh": "千早爱音",
+      "character_nicknames": [
+        {
+          "jp": "あのちゃん",
+          "zh": "爱音酱"
+        },
+        {
+          "jp": "あのんちゃん",
+          "zh": "爱音酱"
+        },
+        {
+          "jp": "あのん",
+          "zh": "爱音"
+        }
+      ],
+      "image_color": "#FF8899",
+      "mc_style_notes": "节奏吉他兼MC主控/气氛活跃担当；喜欢带头提议展示新演出服、抛冷笑话/谐音梗（如DAY1「MM＝みんなMyGO!!!!!」）、活跃互动，常被立希吐槽。"
+    },
+    {
+      "speaker_id": "rana",
+      "role": "Gt.",
+      "cast_jp": "青木陽菜",
+      "cast_kana": "あおき ひな",
+      "cast_zh": "青木阳菜",
+      "cast_nicknames": [
+        {
+          "jp": "ひなぴよ",
+          "zh": "阳菜 / Hinapiyo"
+        },
+        {
+          "jp": "ひなちゃん",
+          "zh": "阳菜酱"
+        },
+        {
+          "jp": "ぴよちゃん",
+          "zh": "Piyo酱"
+        }
+      ],
+      "character_stage": "要楽奈",
+      "character_stage_kana": "らーな",
+      "character_full_jp": "要楽奈",
+      "character_full_kana": "かなめ らーな",
+      "character_full_zh": "要乐奈",
+      "character_nicknames": [
+        {
+          "jp": "らーなちゃん",
+          "zh": "乐奈酱"
+        },
+        {
+          "jp": "楽奈ちゃん",
+          "zh": "乐奈酱"
+        },
+        {
+          "jp": "抹茶パフェ",
+          "zh": "抹茶芭菲"
+        }
+      ],
+      "image_color": "#77DD77",
+      "mc_style_notes": "主音吉他；角色状态下说话简短直率、爱抹茶（如DAY1「MM＝抹茶緑」）、形容新衣服「涼しい（很凉快）」，安可声优致辞活泼元气。"
+    },
+    {
+      "speaker_id": "soyo",
+      "role": "Ba.",
+      "cast_jp": "小日向美香",
+      "cast_kana": "こひなた みか",
+      "cast_zh": "小日向美香",
+      "cast_nicknames": [
+        {
+          "jp": "みかんちゃん",
+          "zh": "蜜柑酱 / 美香酱"
+        },
+        {
+          "jp": "みかちゃん",
+          "zh": "美香酱"
+        },
+        {
+          "jp": "こひなた",
+          "zh": "小日向"
+        }
+      ],
+      "character_stage": "長崎そよ",
+      "character_stage_kana": "そよ",
+      "character_full_jp": "長崎そよ",
+      "character_full_kana": "ながさき そよ",
+      "character_full_zh": "长崎爽世",
+      "character_nicknames": [
+        {
+          "jp": "そよちゃん",
+          "zh": "爽世酱"
+        },
+        {
+          "jp": "そよりん",
+          "zh": "爽世"
+        }
+      ],
+      "image_color": "#FFDD88",
+      "mc_style_notes": "贝斯手；角色状态下温柔端庄、擅长圆场和科普（如DAY1纠正MM是「みなとみらい」），偶带微妙吐嘈；声优本人亲切温柔，中文名统一用「长崎爽世」（非素世）。"
+    },
+    {
+      "speaker_id": "taki",
+      "role": "Dr.",
+      "cast_jp": "林鼓子",
+      "cast_kana": "はやし ここ",
+      "cast_zh": "林鼓子",
+      "cast_nicknames": [
+        {
+          "jp": "ここちゃん",
+          "zh": "鼓子酱"
+        },
+        {
+          "jp": "はやし",
+          "zh": "林鼓子"
+        }
+      ],
+      "character_stage": "椎名立希",
+      "character_stage_kana": "たき",
+      "character_full_jp": "椎名立希",
+      "character_full_kana": "しいな たき",
+      "character_full_zh": "椎名立希",
+      "character_nicknames": [
+        {
+          "jp": "りっきー",
+          "zh": "Rikki / 立希"
+        },
+        {
+          "jp": "たきちゃん",
+          "zh": "立希酱"
+        }
+      ],
+      "image_color": "#7777AA",
+      "mc_style_notes": "鼓手；角色状态下对爱音冷淡毒舌（「また？」），对灯则瞬间温柔秒赞同（「私もそう思う！」）；安可声优致辞爽朗热情、节奏感强。"
+    }
+  ],
+  "asr_homophone_traps_rule11": [
+    {
+      "wrong_asr_examples": [
+        "迷子",
+        "マイゴー",
+        "舞子",
+        "麻衣子",
+        "マイコ",
+        "毎号"
+      ],
+      "correct_jp": "MyGO!!!!!（マイゴ）",
+      "correct_zh": "MyGO!!!!!",
+      "notes": "乐队名；注意区分普通词「迷子（迷路的孩子）」与乐队名「MyGO!!!!!」"
+    },
+    {
+      "wrong_asr_examples": [
+        "高松灯り",
+        "灯り",
+        "ともりん",
+        "とまり"
+      ],
+      "correct_jp": "高松燈（たかまつ ともり）",
+      "correct_zh": "高松灯",
+      "notes": "主唱角色名"
+    },
+    {
+      "wrong_asr_examples": [
+        "陽宮",
+        "用宮",
+        "洋宮",
+        "ようみや",
+        "ひな"
+      ],
+      "correct_jp": "羊宮妃那（ようみや ひな）",
+      "correct_zh": "羊宫妃那",
+      "notes": "高松灯声优；注意同队青木陽菜也叫ひな"
+    },
+    {
+      "wrong_asr_examples": [
+        "館石",
+        "建石",
+        "たていし",
+        "アノン",
+        "あのん"
+      ],
+      "correct_jp": "立石凛 / 千早愛音",
+      "correct_zh": "立石凛 / 千早爱音",
+      "notes": "爱音声优与角色名"
+    },
+    {
+      "wrong_asr_examples": [
+        "ラーナ",
+        "ラナ",
+        "らな",
+        "要らな",
+        "楽な",
+        "青木ひな"
+      ],
+      "correct_jp": "要楽奈（かなめ らーな） / 青木陽菜",
+      "correct_zh": "要乐奈 / 青木阳菜",
+      "notes": "Whisper常将らーな听成「楽な」「ラナ」"
+    },
+    {
+      "wrong_asr_examples": [
+        "そよ風",
+        "素世",
+        "小日向みか",
+        "みかん"
+      ],
+      "correct_jp": "長崎そよ / 小日向美香",
+      "correct_zh": "长崎爽世 / 小日向美香",
+      "notes": "中文名统一用「长崎爽世」；みかんちゃん是小日向美香昵称"
+    },
+    {
+      "wrong_asr_examples": [
+        "滝",
+        "たっきー",
+        "リッキー",
+        "立木",
+        "林ここ",
+        "林子"
+      ],
+      "correct_jp": "椎名立希（たき / りっきー） / 林鼓子（はやし ここ）",
+      "correct_zh": "椎名立希 / 林鼓子",
+      "notes": "爱音常叫立希「りっきー」"
+    },
+    {
+      "wrong_asr_examples": [
+        "繋ぎ目",
+        "継ぎ目",
+        "つなぎ目"
+      ],
+      "correct_jp": "つなぎ目の向こうに",
+      "correct_zh": "在接缝的另一端 / つなぎ目の向こうに",
+      "notes": "9th LIVE 官方日文标题必须用平假名「つなぎ目の向こうに」，不可写汉字「繋ぎ目」"
+    },
+    {
+      "wrong_asr_examples": [
+        "ピアアリーナ",
+        "ピアリーナ",
+        "ピアーナ",
+        "エムエム",
+        "港未来",
+        "みなとみらい"
+      ],
+      "correct_jp": "ぴあアリーナMM（みなとみらい）",
+      "correct_zh": "Pia Arena MM（港未来）",
+      "notes": "演出场馆；DAY1 MC1玩MM缩写梗：「みんなMyGO!!!!!」「抹茶緑」「みなとみらい」"
+    },
+    {
+      "wrong_asr_examples": [
+        "抹茶緑",
+        "まっちゃみどり",
+        "みんな迷子"
+      ],
+      "correct_jp": "抹茶緑 / みんなMyGO!!!!!",
+      "correct_zh": "抹茶绿 / 大家都是MyGO!!!!!",
+      "notes": "DAY1 MC1 ぴあアリーナMM「MM」含义猜谜梗"
+    },
+    {
+      "wrong_asr_examples": [
+        "地平線",
+        "ちへいせん",
+        "知並跡",
+        "致命跡"
+      ],
+      "correct_jp": "致並跡（ちへいせん）",
+      "correct_zh": "《致并迹》",
+      "notes": "MyGO!!!!! 3rd Album（2026-07-15发售），读音ちへいせん，Whisper极易听成「地平線」"
+    },
+    {
+      "wrong_asr_examples": [
+        "ライン",
+        "LINE",
+        "羅映線",
+        "らえいせん",
+        "来園線"
+      ],
+      "correct_jp": "羅永線（ライン）",
+      "correct_zh": "《罗永线》",
+      "notes": "3rd Album表題曲、9th LIVE本篇压轴初披露曲，读音ライン"
+    },
+    {
+      "wrong_asr_examples": [
+        "ページ",
+        "頁",
+        "残根字",
+        "残痕児"
+      ],
+      "correct_jp": "残痕字（ページ）",
+      "correct_zh": "《残痕字》",
+      "notes": "9th LIVE初披露曲，读音ページ"
+    },
+    {
+      "wrong_asr_examples": [
+        "照明参加",
+        "証明賛歌",
+        "生命讃歌",
+        "正明参加",
+        "しょうめいさんか"
+      ],
+      "correct_jp": "証命讃歌（しょうめいさんか）",
+      "correct_zh": "《证命赞歌》",
+      "notes": "9th LIVE初披露曲（田邊駿一提供），Whisper极易听成「照明参加」"
+    },
+    {
+      "wrong_asr_examples": [
+        "正真正銘",
+        "昇進証明",
+        "しょうしんしょうめい"
+      ],
+      "correct_jp": "掌心正銘（しょうしんしょうめい）",
+      "correct_zh": "《掌心正铭》",
+      "notes": "Whisper极易听成「正真正銘」"
+    },
+    {
+      "wrong_asr_examples": [
+        "サイレント",
+        "製構想",
+        "正攻法",
+        "性構想",
+        "静降層"
+      ],
+      "correct_jp": "静降想（サイレント）",
+      "correct_zh": "《静降想》",
+      "notes": "8th Single表題曲，读音サイレント"
+    },
+    {
+      "wrong_asr_examples": [
+        "描く未来",
+        "えがくみらい",
+        "エガク未来"
+      ],
+      "correct_jp": "エガクミライ",
+      "correct_zh": "《描绘未来》",
+      "notes": "官方曲名为片假名「エガクミライ」（Aqua Timez太志/大介提供）"
+    },
+    {
+      "wrong_asr_examples": [
+        "リフレイン",
+        "りふれいん",
+        "輪舞雨"
+      ],
+      "correct_jp": "輪符雨（リフレイン）",
+      "correct_zh": "《轮符雨》",
+      "notes": "读音リフレイン"
+    },
+    {
+      "wrong_asr_examples": [
+        "呼吸",
+        "高級",
+        "こきゅう",
+        "処旧生"
+      ],
+      "correct_jp": "処救生（こきゅう）",
+      "correct_zh": "《处救生》",
+      "notes": "Whisper极易听成「呼吸」"
+    },
+    {
+      "wrong_asr_examples": [
+        "さすらい",
+        "流浪",
+        "砂寸層"
+      ],
+      "correct_jp": "砂寸奏（さすらい）",
+      "correct_zh": "《砂寸奏》",
+      "notes": "读音さすらい"
+    },
+    {
+      "wrong_asr_examples": [
+        "一日千秋",
+        "一実専修",
+        "いちじつせんしゅう"
+      ],
+      "correct_jp": "聿日箋秋（いちじつせんしゅう）",
+      "correct_zh": "《聿日笺秋》",
+      "notes": "Whisper极易听成「一日千秋」"
+    },
+    {
+      "wrong_asr_examples": [
+        "迷い歌",
+        "迷い唄",
+        "まよいうた",
+        "迷性叫"
+      ],
+      "correct_jp": "迷星叫（まよいうた）",
+      "correct_zh": "《迷星叫》",
+      "notes": "出道曲，读音まよいうた"
+    },
+    {
+      "wrong_asr_examples": [
+        "パノラマ",
+        "たんていざん"
+      ],
+      "correct_jp": "端程山（パノラマ）",
+      "correct_zh": "《端程山》",
+      "notes": "DAY1限定曲，读音パノラマ"
+    },
+    {
+      "wrong_asr_examples": [
+        "一雫",
+        "ひとしずく",
+        "一滴",
+        "一雫空"
+      ],
+      "correct_jp": "壱雫空（ひとしずく）",
+      "correct_zh": "《壹雫空》",
+      "notes": "DAY2限定曲、TV动画OP，读音ひとしずく"
+    },
+    {
+      "wrong_asr_examples": [
+        "シルエットダンス",
+        "影色前"
+      ],
+      "correct_jp": "影色舞（シルエットダンス）",
+      "correct_zh": "《影色舞》",
+      "notes": "安可第1曲，读音シルエットダンス"
+    },
+    {
+      "wrong_asr_examples": [
+        "往来",
+        "オーライ",
+        "オールライト",
+        "おうらい"
+      ],
+      "correct_jp": "往欄印（おうらい）",
+      "correct_zh": "《往栏印》",
+      "notes": "DAY1安可压轴，读音おうらい"
+    },
+    {
+      "wrong_asr_examples": [
+        "一期一会",
+        "音位置へ",
+        "おといちえ"
+      ],
+      "correct_jp": "音一会（おといちえ）",
+      "correct_zh": "《音一会》",
+      "notes": "DAY2安可压轴，Whisper极易听成「一期一会」"
+    },
+    {
+      "wrong_asr_examples": [
+        "メロディ",
+        "メロディー",
+        "迷路日日"
+      ],
+      "correct_jp": "迷路日々（メロディ）",
+      "correct_zh": "《迷路日日》",
+      "notes": "DAY1开场曲，读音メロディ"
+    },
+    {
+      "wrong_asr_examples": [
+        "ココロ",
+        "こころ",
+        "孤壊労"
+      ],
+      "correct_jp": "孤壊牢（こころ）",
+      "correct_zh": "《孤坏牢》",
+      "notes": "DAY2开场曲，读音こころ"
+    },
+    {
+      "wrong_asr_examples": [
+        "アゲイン",
+        "Again",
+        "明減音"
+      ],
+      "correct_jp": "明弦音（アゲイン）",
+      "correct_zh": "《明弦音》",
+      "notes": "M02，读音アゲイン"
+    },
+    {
+      "wrong_asr_examples": [
+        "名跡波",
+        "明石派",
+        "めいせきは"
+      ],
+      "correct_jp": "迷跡波（めいせきは）",
+      "correct_zh": "《迷迹波》",
+      "notes": "1st Album"
+    },
+    {
+      "wrong_asr_examples": [
+        "陸奥",
+        "みちのく",
+        "跡暖空"
+      ],
+      "correct_jp": "跡暖空（みちのく）",
+      "correct_zh": "《迹暖空》",
+      "notes": "2nd Album，读音みちのく"
+    },
+    {
+      "wrong_asr_examples": [
+        "セピア",
+        "世田谷",
+        "接点彩"
+      ],
+      "correct_jp": "世点彩（せぴあ）",
+      "correct_zh": "《世点彩》",
+      "notes": "9th Single（本场告知2026年秋发售；后于11/11发行并收录本BD）"
+    },
+    {
+      "wrong_asr_examples": [
+        "再建編",
+        "再掲編",
+        "最敬編",
+        "神戸再景",
+        "ワールド記念"
+      ],
+      "correct_jp": "神戸再景編 / ワールド記念ホール",
+      "correct_zh": "神户再景篇 / 世界纪念馆",
+      "notes": "9th LIVE 追加公演：2026年11月14-15日 神戸ワールド記念ホール"
+    },
+    {
+      "wrong_asr_examples": [
+        "迷子センター",
+        "迷子集会",
+        "鴻巣",
+        "クレアこうのす",
+        "築葉書",
+        "日常の築"
+      ],
+      "correct_jp": "MyGO!!!!!の「迷子集会」出張版 第三弾 - 日常の築葉書 - / クレアこうのす",
+      "correct_zh": "《MyGO!!!!!的迷子集会》出差版第三弹 -日常的筑叶书- / 鸿巢市文化中心",
+      "notes": "2026年8月8日埼玉公演，9th LIVE安可告知器材开放席发售"
+    },
+    {
+      "wrong_asr_examples": [
+        "ミルサージュ",
+        "ミルサー",
+        "汐見蛍",
+        "薬師寺"
+      ],
+      "correct_jp": "millsage（ミルサージュ） / 汐見蛍役・薬師寺李有",
+      "correct_zh": "millsage / 汐见萤役·药师寺李有",
+      "notes": "DAY1暖场嘉宾，初披露「カーネーションの咲く日に」"
+    },
+    {
+      "wrong_asr_examples": [
+        "一家団欒",
+        "一家だんらん",
+        "ダンブロック",
+        "須賀蕾叶",
+        "馬橋心玖",
+        "橘めい",
+        "涼泉桜花"
+      ],
+      "correct_jp": "一家Dumb Rock!（いっかだんらん） / 橘めい・涼泉桜花",
+      "correct_zh": "一家Dumb Rock! / 橘芽衣·凉泉樱花",
+      "notes": "DAY2暖场嘉宾，读音いっかだんらん，Whisper必听成「一家団欒」"
+    },
+    {
+      "wrong_asr_examples": [
+        "アワーノーツ",
+        "アワーノート",
+        "Our Note"
+      ],
+      "correct_jp": "BanG Dream! Our Notes（バンドリ！アワーノーツ）",
+      "correct_zh": "《BanG Dream! Our Notes》",
+      "notes": "2026年新作音游，millsage与一家Dumb Rock!登场作品"
+    },
+    {
+      "wrong_asr_examples": [
+        "ガルパ",
+        "打ち上げガチャ",
+        "ステージチャレンジ"
+      ],
+      "correct_jp": "ガルパ / ライブ打ち上げガチャ / ステージチャレンジ",
+      "correct_zh": "Garupa / 演唱会庆功扭蛋 / 舞台挑战",
+      "notes": "手游《BanG Dream! 少女乐团派对！》联动告知"
+    },
+    {
+      "wrong_asr_examples": [
+        "紗幕",
+        "しゃまく",
+        "斜幕"
+      ],
+      "correct_jp": "紗幕（しゃまく）",
+      "correct_zh": "纱幕",
+      "notes": "M06-M08三连曲使用的半透明投影纱幕演出"
+    }
+  ],
+  "band_terms_and_catchphrases": [
+    {
+      "jp": "MyGO!!!!!",
+      "reading": "マイゴ",
+      "zh": "MyGO!!!!!",
+      "notes": "保持英文原样，含5个感叹号"
+    },
+    {
+      "jp": "迷子でもいい、迷子でも進め。",
+      "zh": "迷茫也无妨，迷茫着也要前行。",
+      "notes": "MyGO!!!!! 核心标语"
+    },
+    {
+      "jp": "迷子でもいい、前へ進め",
+      "zh": "迷茫也无妨，向前迈进吧",
+      "notes": "官方常用宣传语"
+    },
+    {
+      "jp": "一生",
+      "reading": "いっしょう",
+      "zh": "一辈子",
+      "notes": "MyGO!!!!! 高频核心词（「一生バンドやってくれる？」等）"
+    },
+    {
+      "jp": "バンドリーマー",
+      "zh": "BanG Dreamer / 邦邦人",
+      "notes": "视语境译为「各位」或「BanG Dreamer」"
+    },
+    {
+      "jp": "迷子集会",
+      "reading": "マイゴセンター",
+      "zh": "迷子集会",
+      "notes": "MyGO!!!!! 官方广播节目"
+    },
+    {
+      "jp": "アリーナ / 2階 / 3階 / 4階 / 立ち見 / 配信",
+      "zh": "内场 / 二楼 / 三楼 / 四楼 / 站席 / 直播（的各位）",
+      "notes": "ぴあアリーナMM 场馆分区及线上直播观众互动称呼"
+    },
+    {
+      "jp": "ライブビューイング / LV",
+      "zh": "影院转播 / Live Viewing",
+      "notes": "剧场转播观众称呼"
+    },
+    {
+      "jp": "銀テープ / 銀テ",
+      "zh": "银彩带",
+      "notes": "EN2（DAY1 往欄印 / DAY2 音一会）喷射彩带"
+    },
+    {
+      "jp": "アンコール",
+      "zh": "安可",
+      "notes": "返场演出"
+    },
+    {
+      "jp": "生声 / マイクなし",
+      "zh": "原声 / 不用麦克风",
+      "notes": "Ch25 Curtain Call 谢幕时全员拉手无麦大喊「ありがとうございました！」"
+    }
+  ],
+  "sections": {
+    "concert_9th_yokohama_specific": [
+      {
+        "jp": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」",
+        "zh": "MyGO!!!!! 9th LIVE「在接缝的另一端」",
+        "notes": "2026年7月18日・19日 ぴあアリーナMM 2DAYS；单独公演史上最大动员"
+      },
+      {
+        "jp": "ぴあアリーナMM",
+        "reading": "ぴあアリーナ エムエム",
+        "zh": "Pia Arena MM",
+        "notes": "横滨港未来场馆；DAY1 MC1玩MM梗（みんなMyGO!!!!! / 抹茶緑 / みなとみらい）"
+      },
+      {
+        "jp": "新衣装",
+        "zh": "新演出服",
+        "notes": "9th LIVE初披露新服装；MC1全员转圈展示（愛音：不对称裙+荷叶边袜、そよ：开叉裙、楽奈：凉快、燈：同款黄色腰带、立希：秒附和燈）"
+      },
+      {
+        "jp": "紗幕（しゃまく）",
+        "zh": "纱幕",
+        "notes": "Ch09-Ch11三曲投影纱幕：DAY1 静降想(雪)→エガクミライ(夏海)→輪符雨(雨)；DAY2 倒序 輪符雨→エガクミライ→静降想"
+      },
+      {
+        "jp": "3rd Album「致並跡」",
+        "reading": "ちへいせん",
+        "zh": "3rd专辑《致并迹》",
+        "notes": "2026年7月15日（公演3天前）发售，收录羅永線/残痕字/掌心正銘/証命讃歌/エガクミライ/静降想/素寄曲/騒混出/聿日箋秋/往欄印；限定盘含8th LIVE BD"
+      },
+      {
+        "jp": "羅永線 MV公開",
+        "zh": "《罗永线》MV公开",
+        "notes": "本场安可告知：3rd Album表題曲《罗永线》官方MV于YouTube公开"
+      },
+      {
+        "jp": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」- 神戸再景編 -",
+        "zh": "MyGO!!!!! 9th LIVE「在接缝的另一端」- 神户再景篇 -",
+        "notes": "本场安可告知：2026年11月14日・15日 兵库神户世界纪念馆（ワールド記念ホール）追加公演；《致并迹》初回封入最速先行抽选券"
+      },
+      {
+        "jp": "MyGO!!!!! 9th Single",
+        "zh": "MyGO!!!!! 9th单曲",
+        "notes": "本场安可告知：预定2026年秋发售（当时未公开标题，后定名《世点彩》于11/11发售）"
+      },
+      {
+        "jp": "MyGO!!!!!の「迷子集会」出張版 第三弾 - 日常の築葉書 -",
+        "zh": "《MyGO!!!!!的迷子集会》出差版第三弹 -日常的筑叶书-",
+        "notes": "本场安可告知：2026年8月8日 埼玉・鸿巢市文化中心（クレアこうのす）大礼堂，7/20起发售器材开放席"
+      },
+      {
+        "jp": "ガルパ ステージチャレンジ特別ステージ / ライブ打ち上げガチャ",
+        "zh": "Garupa舞台挑战特别关卡 / 演唱会庆功扭蛋",
+        "notes": "本场安可告知手游联动活动"
+      },
+      {
+        "jp": "millsage「カーネーションの咲く日に」 / 一家Dumb Rock!「Keep on Riddim」",
+        "zh": "millsage《康乃馨绽放之日》 / 一家Dumb Rock!《Keep on Riddim》",
+        "notes": "DAY1/DAY2暖场新曲分别于7/19、7/20数字发行，两团1st Single「鳴らす」「ピースフル・ピーシーズ！」9/30发售并办お渡し会与Our Notes试玩会"
+      }
+    ],
+    "past_mygo_lives_for_mc_callbacks": [
+      {
+        "jp": "1st LIVE「僕たちはここで叫ぶ」",
+        "date": "2022-07-03",
+        "zh": "1st LIVE「我们于此呼喊」",
+        "notes": "DAY2 MC2 回顾历年夏季LIVE时提及"
+      },
+      {
+        "jp": "2nd LIVE「そのままを抱きしめて」",
+        "date": "2022-09-10",
+        "zh": "2nd LIVE「就这样紧紧相拥」"
+      },
+      {
+        "jp": "3rd LIVE「声を抱えて生きる」",
+        "date": "2022-11-26",
+        "zh": "3rd LIVE「怀抱声音而活」"
+      },
+      {
+        "jp": "4th LIVE「前へ進む音の中で」",
+        "date": "2023-04-09",
+        "zh": "4th LIVE「在向前的乐音之中」"
+      },
+      {
+        "jp": "5th LIVE「迷うことに迷わない」",
+        "date": "2023-08-12",
+        "zh": "5th LIVE「不再迷茫于迷茫」",
+        "notes": "DAY2 MC2 回顾历年夏季LIVE时提及"
+      },
+      {
+        "jp": "BanG Dream! 12th☆LIVE DAY2「ちいさな一瞬」",
+        "date": "2023-11-04",
+        "zh": "12th☆LIVE DAY2「微小的一瞬」"
+      },
+      {
+        "jp": "ZEPP TOUR 2024「彷徨する渇望」",
+        "date": "2024-02~04",
+        "zh": "ZEPP巡演2024「彷徨的渴望」"
+      },
+      {
+        "jp": "Poppin'Party×MyGO!!!!!「Divide/Unite」",
+        "date": "2024-04-29",
+        "zh": "Poppin'Party×MyGO!!!!! 联合公演「Divide/Unite」"
+      },
+      {
+        "jp": "6th LIVE「見つけた景色、たずさえて」",
+        "date": "2024-07-27/28",
+        "zh": "6th LIVE「携寻得之景」"
+      },
+      {
+        "jp": "7th LIVE「こたえなんてなくても」",
+        "date": "2024-12-22",
+        "zh": "7th LIVE「即便没有答案」"
+      },
+      {
+        "jp": "MyGO!!!!!×Ave Mujica「わかれ道の、その先へ」",
+        "date": "2025-04-26/27",
+        "zh": "MyGO!!!!!×Ave Mujica「分歧路的彼方」"
+      },
+      {
+        "jp": "ZEPP TOUR 2025「心のはしを辿って」",
+        "date": "2025-07",
+        "zh": "ZEPP巡演2025「追寻心之边缘」"
+      },
+      {
+        "jp": "8th LIVE「想いのかたちが積もるとき」",
+        "date": "2025-12-06",
+        "zh": "8th LIVE「当思念之形堆积之时」",
+        "notes": "京王アリーナTOKYO，收录于3rd Album「致並跡」限定盘BD"
+      },
+      {
+        "jp": "BanG Dream! 10th Anniversary LIVE「In the name of BanG Dream!」",
+        "date": "2026-02-28",
+        "zh": "BanG Dream! 10周年纪念演唱会"
+      },
+      {
+        "jp": "MyGO!!!!!×Ave Mujica「“moment / memory”」",
+        "date": "2026-03-01",
+        "zh": "MyGO!!!!!×Ave Mujica 双人公演「“moment / memory”」"
+      }
+    ],
+    "song_titles_for_mc_recognition": [
+      "迷路日々 (メロディ)",
+      "孤壊牢 (こころ)",
+      "明弦音 (アゲイン)",
+      "残痕字 (ページ)",
+      "掌心正銘 (しょうしんしょうめい)",
+      "砂寸奏 (さすらい)",
+      "静降想 (サイレント)",
+      "エガクミライ",
+      "輪符雨 (リフレイン)",
+      "処救生 (こきゅう)",
+      "歌いましょう鳴らしましょう",
+      "証命讃歌 (しょうめいさんか)",
+      "聿日箋秋 (いちじつせんしゅう)",
+      "迷星叫 (まよいうた)",
+      "端程山 (パノラマ)",
+      "壱雫空 (ひとしずく)",
+      "羅永線 (ライン)",
+      "影色舞 (シルエットダンス)",
+      "往欄印 (おうらい)",
+      "音一会 (おといちえ)",
+      "素寄曲 (すきま)",
+      "騒混出 (サンデー)",
+      "世点彩 (せぴあ)"
+    ]
+  }
+}

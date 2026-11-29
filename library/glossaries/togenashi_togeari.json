@@ -1,0 +1,308 @@
+{
+  "band": "togenashi_togeari",
+  "display_name": "トゲナシトゲアリ",
+  "updated_at": "2026-11-29",
+  "standardized_names_rule": "Throughout all Simplified Chinese subtitles and Speaker_Tags (OpenCC t2s + embedded-font cmap gate): 井芹仁菜 / 河原木桃香 / 安和昴 (日文原名「安和すばる」) / 海老冢智 (日文原名「海老塚智」) / 卢帕 (日文原名「ルパ」). VAs: 理名 / 夕莉 / 美怜 / 凪都 (OpenCC+cmap门禁及嵌入字体均支持「凪」U+51EA，不再强制替换为「Natsu」) / 朱李. Band name: トゲナシトゲアリ / TOGENASHI TOGEARI / 无刺有刺.",
+  "lineups": {
+    "5member": {
+      "label": "Full 5-Member Lineup (Original / Complete Roster)",
+      "va_ids": ["rina", "yuri", "mirei", "natsu", "shuri"],
+      "speaker_ids": ["nina", "momoka", "subaru", "tomo", "rupa"]
+    },
+    "3member": {
+      "label": "3-Member Active Lineup (2025.05–present, with support Dr. & Key. during Mirei/Natsu hiatus)",
+      "va_ids": ["rina", "yuri", "shuri"],
+      "speaker_ids": ["nina", "momoka", "rupa"]
+    }
+  },
+  "members": [
+    {
+      "va_id": "rina",
+      "speaker_id": "nina",
+      "lineup_active": ["5member", "3member"],
+      "role": "Vo.",
+      "cast_jp": "理名",
+      "cast_kana": "りな",
+      "cast_zh": "理名",
+      "cast_nicknames": [
+        {"jp": "りなちゃん", "zh": "理名酱"},
+        {"jp": "理名さん", "zh": "理名桑"}
+      ],
+      "character_stage": "井芹仁菜",
+      "character_stage_kana": "いせり にな",
+      "character_full_jp": "井芹仁菜",
+      "character_full_kana": "いせり にな",
+      "character_full_zh": "井芹仁菜",
+      "character_nicknames": [
+        {"jp": "仁菜", "zh": "仁菜"},
+        {"jp": "仁菜ちゃん", "zh": "仁菜酱"},
+        {"jp": "にな", "zh": "仁菜"}
+      ],
+      "image_color": "#E60033",
+      "mc_style_notes": "主唱兼核心MC带动者（5人及3人体制均在编）；嗓音极具爆发力与清澈穿透感，MC语气真诚直率带倔强与热血感，常带动全场喊声、提及川崎圣地与粉丝支持。"
+    },
+    {
+      "va_id": "yuri",
+      "speaker_id": "momoka",
+      "lineup_active": ["5member", "3member"],
+      "role": "Gt.",
+      "cast_jp": "夕莉",
+      "cast_kana": "ゆり",
+      "cast_zh": "夕莉",
+      "cast_nicknames": [
+        {"jp": "ゆりちゃん", "zh": "夕莉酱"},
+        {"jp": "夕莉さん", "zh": "夕莉桑"}
+      ],
+      "character_stage": "河原木桃香",
+      "character_stage_kana": "かわらぎ ももか",
+      "character_full_jp": "河原木桃香",
+      "character_full_kana": "かわらぎ ももか",
+      "character_full_zh": "河原木桃香",
+      "character_nicknames": [
+        {"jp": "桃香", "zh": "桃香"},
+        {"jp": "桃香さん", "zh": "桃香姐 / 桃香桑"},
+        {"jp": "ももか", "zh": "桃香"}
+      ],
+      "image_color": "#44BBFF",
+      "mc_style_notes": "吉他手（5人及3人体制均在编）；舞台台风潇洒帅气，MC语气温柔沉稳、擅长与理名和朱李一唱一和，在3人体制下承担重要控场与告知发言。"
+    },
+    {
+      "va_id": "mirei",
+      "speaker_id": "subaru",
+      "lineup_active": ["5member"],
+      "role": "Dr.",
+      "cast_jp": "美怜",
+      "cast_kana": "みれい",
+      "cast_zh": "美怜",
+      "cast_nicknames": [
+        {"jp": "みれいちゃん", "zh": "美怜酱"}
+      ],
+      "character_stage": "安和すばる",
+      "character_stage_kana": "あわ すばる",
+      "character_full_jp": "安和すばる",
+      "character_full_kana": "あわ すばる",
+      "character_full_zh": "安和昴",
+      "character_nicknames": [
+        {"jp": "すばる", "zh": "昴"},
+        {"jp": "すばるちゃん", "zh": "昴酱"}
+      ],
+      "image_color": "#44CC77",
+      "mc_style_notes": "鼓手（5人完全体阵容，2025年5月起休养暂停活动）；MC开朗活泼、善解人意，常调节队内气氛。"
+    },
+    {
+      "va_id": "natsu",
+      "speaker_id": "tomo",
+      "lineup_active": ["5member"],
+      "role": "Key.",
+      "cast_jp": "凪都",
+      "cast_kana": "なつ",
+      "cast_zh": "凪都",
+      "cast_zh_alt": "Natsu（旧GB2312替代写法；现OpenCC+cmap门禁及嵌入字体已完整支持原艺名「凪都」）",
+      "cast_nicknames": [
+        {"jp": "なつちゃん", "zh": "凪都酱 / Natsu酱"}
+      ],
+      "character_stage": "海老塚智",
+      "character_stage_kana": "えびづか とも",
+      "character_full_jp": "海老塚智",
+      "character_full_kana": "えびづか とも",
+      "character_full_zh": "海老冢智",
+      "character_nicknames": [
+        {"jp": "智", "zh": "智"},
+        {"jp": "智ちゃん", "zh": "智酱"}
+      ],
+      "image_color": "#FF66AA",
+      "mc_style_notes": "键盘手（5人完全体阵容，2025年5月起休养暂停活动）；音乐造诣扎实，角色状态傲娇毒舌、与ルパ组成双人组合 beni-shouga，声优本人发言认真细腻。"
+    },
+    {
+      "va_id": "shuri",
+      "speaker_id": "rupa",
+      "lineup_active": ["5member", "3member"],
+      "role": "Ba.",
+      "cast_jp": "朱李",
+      "cast_kana": "しゅり",
+      "cast_zh": "朱李",
+      "cast_nicknames": [
+        {"jp": "しゅりちゃん", "zh": "朱李酱"},
+        {"jp": "朱李さん", "zh": "朱李桑"}
+      ],
+      "character_stage": "ルパ",
+      "character_stage_kana": "るぱ",
+      "character_full_jp": "ルパ",
+      "character_full_kana": "るぱ",
+      "character_full_zh": "卢帕",
+      "character_nicknames": [
+        {"jp": "ルパ", "zh": "卢帕"},
+        {"jp": "ルパさん", "zh": "卢帕桑"}
+      ],
+      "image_color": "#FFCC33",
+      "mc_style_notes": "贝斯手（5人及3人体制均在编）；台风稳健且节奏律动强，MC中声线清亮爽朗、擅长暖场互动和感性总结，在3人体制下与理名、夕莉组成核心铁三角。"
+    }
+  ],
+  "asr_homophone_traps_rule11": [
+    {
+      "wrong_asr_examples": ["棘無し棘有り", "トゲ梨", "刺梨", "とげなしとげあり", "とげなしとげとげ"],
+      "correct_jp": "トゲナシトゲアリ",
+      "correct_zh": "TOGENASHI TOGEARI / 无刺有刺",
+      "notes": "官方片假名乐队名「トゲナシトゲアリ」（注意是アリ不是トゲ）"
+    },
+    {
+      "wrong_asr_examples": ["棘々", "とげとげ", "刺々"],
+      "correct_jp": "トゲトゲ",
+      "correct_zh": "TogeToge / 刺刺",
+      "notes": "乐队官方爱称简称"
+    },
+    {
+      "wrong_asr_examples": ["井瀬里", "井セリ", "二菜", "ニーナ", "にな"],
+      "correct_jp": "井芹仁菜（いせり にな）",
+      "correct_zh": "井芹仁菜",
+      "notes": "主唱角色名"
+    },
+    {
+      "wrong_asr_examples": ["川原木", "瓦木", "百花", "ももか"],
+      "correct_jp": "河原木桃香（かわらぎ ももか）",
+      "correct_zh": "河原木桃香",
+      "notes": "吉他手角色名；姓氏是「河原木」非「川原木」"
+    },
+    {
+      "wrong_asr_examples": ["阿波", "粟", "スバル", "安和昴", "あわすばる"],
+      "correct_jp": "安和すばる（あわ すばる）",
+      "correct_zh": "安和昴",
+      "notes": "鼓手角色名；日文原名「すばる」为平假名，中文规范写作「安和昴」"
+    },
+    {
+      "wrong_asr_examples": ["海老原", "恵比寿", "海老津", "とも", "友"],
+      "correct_jp": "海老塚智（えびづか とも）",
+      "correct_zh": "海老冢智",
+      "notes": "键盘手角色名；简中用「冢」非「塚」"
+    },
+    {
+      "wrong_asr_examples": ["ルパン", "るぱ", "鲁邦", "露帕"],
+      "correct_jp": "ルパ",
+      "correct_zh": "卢帕",
+      "notes": "贝斯手角色名；易被ASR误听成「ルパン（鲁邦）」"
+    },
+    {
+      "wrong_asr_examples": ["莉奈", "里奈", "りな", "リナ"],
+      "correct_jp": "理名（りな）",
+      "correct_zh": "理名",
+      "notes": "井芹仁菜声优/主唱艺名"
+    },
+    {
+      "wrong_asr_examples": ["百合", "優里", "由梨", "ゆり", "ユリ"],
+      "correct_jp": "夕莉（ゆり）",
+      "correct_zh": "夕莉",
+      "notes": "河原木桃香声优/吉他手艺名"
+    },
+    {
+      "wrong_asr_examples": ["美玲", "ミレイ", "みれい"],
+      "correct_jp": "美怜（みれい）",
+      "correct_zh": "美怜",
+      "notes": "安和昴声优/鼓手艺名"
+    },
+    {
+      "wrong_asr_examples": ["夏", "奈津", "なつ", "ナツ"],
+      "correct_jp": "凪都（なつ）",
+      "correct_zh": "凪都",
+      "notes": "海老冢智声优/键盘手艺名；ASR几乎必错成「夏」"
+    },
+    {
+      "wrong_asr_examples": ["首里", "珠理", "しゅり", "シュリ"],
+      "correct_jp": "朱李（しゅり）",
+      "correct_zh": "朱李",
+      "notes": "卢帕声优/贝斯手艺名"
+    },
+    {
+      "wrong_asr_examples": ["空の墓", "そらのはこ", "雑踏僕らの町", "弾けて咲く", "語彙とカタルシス"],
+      "correct_jp": "空の箱 / 雑踏、僕らの街 / 爆ぜて咲く / 空白とカタルシス",
+      "correct_zh": "《空之箱》 / 《喧嚣、我们的街道》 / 《爆裂绽放》 / 《空白与宣泄》",
+      "notes": "高频核心曲目同音误识别"
+    },
+    {
+      "wrong_asr_examples": ["ガルクラ", "ガールズバンドくらい", "ダイダス", "紅生姜"],
+      "correct_jp": "ガールズバンドクライ / ダイヤモンドダスト / beni-shouga",
+      "correct_zh": "《Girls Band Cry》 / Diamond Dust / beni-shouga",
+      "notes": "企划简称、对手乐队与队内小分队名"
+    }
+  ],
+  "band_terms_and_catchphrases": [
+    {
+      "jp": "間違ってない！ / 僕は間違ってない",
+      "zh": "我才没有错！",
+      "notes": "井芹仁菜与作品核心精神口号"
+    },
+    {
+      "jp": "小指を立てろ / 中指じゃない小指",
+      "zh": "竖起小指！",
+      "notes": "《Girls Band Cry》与现场粉丝标志性互动手势梗"
+    },
+    {
+      "jp": "新川崎（仮）",
+      "zh": "新川崎（暂）",
+      "notes": "仁菜・桃香・昴初期三人乐队名"
+    },
+    {
+      "jp": "beni-shouga",
+      "zh": "beni-shouga",
+      "notes": "智与卢帕加入トゲナシトゲアリ前的双人组合名"
+    },
+    {
+      "jp": "ダイヤモンドダスト",
+      "zh": "Diamond Dust",
+      "notes": "河原木桃香曾所属的竞争对手乐队"
+    },
+    {
+      "jp": "川崎 / ラゾーナ川崎 / クラブチッタ",
+      "zh": "川崎 / LAZONA川崎 / CLUB CITTA'",
+      "notes": "作品圣地与重要演出场地"
+    },
+    {
+      "jp": "サポートメンバー",
+      "zh": "支援乐手",
+      "notes": "3人体制公演时协助演出的支援鼓手与支援键盘手"
+    },
+    {
+      "jp": "agehasprings / 東映アニメーション",
+      "zh": "agehasprings / 东映动画",
+      "notes": "音乐制作团队与动画制作公司"
+    }
+  ],
+  "sections": {
+    "signature_songs": [
+      "名もなき何もかも",
+      "偽りの理",
+      "気鬱、白濁す",
+      "理想的パラドクスとは",
+      "爆ぜて咲く",
+      "黎明を穿つ",
+      "極私的極彩色アンサー",
+      "傷つき傷つけ痛くて辛い",
+      "運命に賭けたい論理",
+      "サヨナラサヨナラサヨナラ",
+      "雑踏、僕らの街",
+      "誰にもなれない私だから",
+      "空の箱",
+      "声なき魚",
+      "視界の隅 朽ちる音",
+      "心象的フラクタル",
+      "空白とカタルシス",
+      "運命の華",
+      "蝶に結いた赤い糸",
+      "ダレモ",
+      "薄采葵",
+      "碧いif",
+      "無知のち私",
+      "もう何もいらない未来",
+      "渇く、憂う",
+      "飛べない蝶は夢を見る"
+    ],
+    "landmark_lives_for_mc_callbacks": [
+      {"jp": "1st ONE-MAN LIVE「薄明の序奏」", "year": 2024, "zh": "1st专场「薄明的序奏」（横滨1000 CLUB）"},
+      {"jp": "2nd ONE-MAN LIVE「凛音の理」", "year": 2024, "zh": "2nd专场「凛音之理」（川崎CLUB CITTA'）"},
+      {"jp": "3rd ONE-MAN LIVE「咆哮の奏」", "year": 2024, "zh": "3rd专场「咆哮之奏」（TOKYO DOME CITY HALL）"},
+      {"jp": "4th ONE-MAN LIVE「協奏の響」", "year": 2024, "zh": "4th专场「协奏之响」（丰洲PIT）"},
+      {"jp": "5th ONE-MAN LIVE「鳴動の刻」", "year": 2025, "zh": "5th专场「鸣动之刻」（パシフィコ横浜）"},
+      {"jp": "LIVE in 日本武道館「奏檄の叫」", "year": 2025, "zh": "日本武道馆专场「奏檄之叫」"},
+      {"jp": "RAISE A SUILEN×トゲナシトゲアリ「RAISE MY CATHARSIS」", "year": 2025, "zh": "RAS×无刺有刺对邦公演「RAISE MY CATHARSIS」（京王体育馆TOKYO）"}
+    ]
+  }
+}

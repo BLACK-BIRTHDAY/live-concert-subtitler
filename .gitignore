@@ -1,0 +1,40 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments & local runtimes
+venv/
+venv_rocm/
+python/
+cache/
+tmp/
+_tmp_*/
+
+# Large binary tools & model weights
+bin/
+models/
+
+# Copyrighted lyrics, LRC files & enrolled voiceprints (keep template structure only)
+library/songs/*
+!library/songs/.gitkeep
+library/lrc/*
+!library/lrc/.gitkeep
+library/voices/va/*
+!library/voices/va/.gitkeep
+
+# Media & generated work artifacts
+*.mkv
+*.mp4
+*.m2ts
+*.wav
+*.flac
+*.ass
+*.srt
+*.png
+*.jpg
+*.jpeg
+*.log
+*.tmp
+warm_session.json
