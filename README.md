@@ -1,5 +1,7 @@
 # Live Concert Subtitler
 
+**简体中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 > **面向日语 LIVE / 演唱会蓝光（BD / MKV）的声学精校双语特效 ASS 字幕工作流与自动化工具集**
 > *An end-to-end, acoustically verified bilingual ASS subtitling workflow & CLI toolkit for Japanese live concerts (BD/MKV).*
 
