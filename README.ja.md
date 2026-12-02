@@ -31,8 +31,9 @@
 
 ```mermaid
 flowchart LR
-    P0["Phase 0: 既存字幕検索 ＋ 実フレーム10秒スタイル確認画像"] --> S1["Stage 1: チャプター分割・音響解析 ＋ init_manifest"]
-    P0 -. "任意で並列ウォームアップ (--task warmup)" .-> COLAB
+    P01["Phase 0.1: 既存字幕を検索\n(結果が出るまで他工程は実行禁止)"] -->|"続行確定"| P02["Phase 0.2: 実フレーム10秒スタイル確認画像 + 読取準備"]
+    P01 -. "唯一許可の並列 (--task warmup；既存流用時は停止)" .-> COLAB
+    P02 --> S1["Stage 1: チャプター分割・音響解析 ＋ init_manifest"]
     S1 -->|"楽曲"| COLAB["標準 Colab song-pack (RoFormer + Whisper + Stage 1.5)\nまたはローカル ROCm 分離 + fast_lrc_check + CPU Whisper"]
     S1 -->|"MC / 朗読"| MC["Haas 2パス + スライス単位 Whisper 補完\n+ ERes2NetV2 コンタクトシート + 話者候補ヒント"]
     COLAB --> ALIGN["Stage 2: 音素 DP + 20ms RMS + bleed_mask"]
@@ -130,7 +131,7 @@ python -B scripts/library_manager.py doctor
 別ディレクトリから実行する場合は環境変数 `LCS_TOOL_ROOT` を設定できます（未設定時はリポジトリルートを自動検出）。詳細は [references/tool-commands.md](references/tool-commands.md) を参照してください：
 
 ```bash
-# 0. Phase 0.2：実動画フレームから 3 分割スタイル確認画像を即座に出力
+# 0. Phase 0.2（Phase 0.1 の既存字幕検索が完了してから実行）：実動画フレームから 3 分割スタイル確認画像を即座に出力
 python -B scripts/preview_theme_frames.py --mode style --mkv "/path/to/concert.mkv" --band mygo --out "/path/to/proj/preview/style_confirm.png"
 
 # 1. チャプター音声抽出・音響解析・manifest.json 生成

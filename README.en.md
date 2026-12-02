@@ -31,8 +31,9 @@ This repository provides a battle-tested engineering workflow, 25 modular Python
 
 ```mermaid
 flowchart LR
-    P0["Phase 0: Search existing subs + 10s real-frame style preview"] --> S1["Stage 1: Chapter split & acoustic scan + init_manifest"]
-    P0 -. "Optional parallel (--task warmup)" .-> COLAB
+    P01["Phase 0.1: Search existing subtitles\n(No other stage runs before result)"] -->|"Proceed"| P02["Phase 0.2: 10s real-frame style preview + read-only prep"]
+    P01 -. "Only parallel allowed (--task warmup; stop if reusing)" .-> COLAB
+    P02 --> S1["Stage 1: Chapter split & acoustic scan + init_manifest"]
     S1 -->|"Songs"| COLAB["Default Colab song-pack (RoFormer + Whisper + Stage 1.5)\nor Local ROCm sep + fast_lrc_check + CPU Whisper"]
     S1 -->|"MC / Narration"| MC["Haas 2-pass + slice-level Whisper fallback\n+ ERes2NetV2 Contact Sheet + context speaker hints"]
     COLAB --> ALIGN["Stage 2: Phonetic DP + 20ms RMS + bleed_mask"]
@@ -130,7 +131,7 @@ python -B scripts/library_manager.py doctor
 Set `LCS_TOOL_ROOT` if running scripts from outside the repo (defaults to repo root automatically):
 
 ```bash
-# 0. Phase 0.2: Render a 3-panel style confirmation PNG from real video frames
+# 0. Phase 0.2 (only after Phase 0.1 existing-subtitle search completes): Render a 3-panel style confirmation PNG from real video frames
 python -B scripts/preview_theme_frames.py --mode style --mkv "/path/to/concert.mkv" --band mygo --out "/path/to/proj/preview/style_confirm.png"
 
 # 1. Extract chapters, profile acoustics, and initialize manifest.json

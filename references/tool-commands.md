@@ -1,6 +1,6 @@
 # 工具链命令与核心代码清单（Tool Commands & Snippets）
 
-以下全部命令与代码片段均在 **Windows / PowerShell + AMD Ryzen 7 8745HS + Radeon 780M iGPU + FFmpeg 9.0.1 + Python 3.12（`uv`）+ 官方 `colab-cli v0.8.0`** 实测跑通。**默认工作流（用户未指定禁用 Colab 时）**：可用 `run_pipeline.py` 查看进度看板与分阶段调度，Phase 0.2 与 §5.3 用 `preview_theme_frames.py` 一键出真帧确认/QA 图；全部歌曲重算力走 `colab_async_runner.py --task song-pack --gpu-chain L4,A100 --auto-fallback`（内置 `bootstrap ∥ encode/upload` 流式 `.ready` 重叠，支持 `--task warmup`/`--reuse-session` 与 180s 熔断/中途断连自动回退本地 780M ROCm ∥ CPU；一次跑 ≥2 场联产时开跑前主动询问是否切 `--gpu-chain A100,L4` 并直接用 `--proj-dirs "$DAY1" "$DAY2"` 单会话批跑），拆轨/视觉排查/`init_manifest.py`/MC（`Haas` + 切片级 Whisper 混合回退）/`draft_mc_bilingual.py`/对齐/ASS/质检留本地。**用户明确指定不用 Colab / 纯本地时**：零网络探针直走下方纯本地 780M ROCm ∥ CPU 命令。替换路径变量（如 `$PROJ = "D:\my_live_sub"`）即可直接用于新演唱会项目。
+以下全部命令与代码片段均在 **Windows / PowerShell + AMD Ryzen 7 8745HS + Radeon 780M iGPU + FFmpeg 9.0.1 + Python 3.12（`uv`）+ 官方 `colab-cli v0.8.0`** 实测跑通。**Phase 0.1 强门禁**：现成字幕全网检索结果出来之前，**仅允许并行可选的 Colab 热机（`colab_async_runner.py --task warmup`，未禁用 Colab 时），严禁执行其他任何工序**（若最终采用现成字幕精修且无需分离/ASR 则立即停机）。**默认工作流（搜索出结果且用户未指定禁用 Colab 时）**：Phase 0.2 与 §5.3 用 `preview_theme_frames.py` 一键出真帧确认/QA 图，配合 `run_pipeline.py` 查看进度看板与分阶段调度；全部歌曲重算力走 `colab_async_runner.py --task song-pack --gpu-chain L4,A100 --auto-fallback`（内置 `bootstrap ∥ encode/upload` 流式 `.ready` 重叠，支持 `--task warmup`/`--reuse-session` 与 180s 熔断/中途断连自动回退本地 780M ROCm ∥ CPU；一次跑 ≥2 场联产时开跑前主动询问是否切 `--gpu-chain A100,L4` 并直接用 `--proj-dirs "$DAY1" "$DAY2"` 单会话批跑），拆轨/视觉排查/`init_manifest.py`/MC（`Haas` + 切片级 Whisper 混合回退）/`draft_mc_bilingual.py`/对齐/ASS/质检留本地。**用户明确指定不用 Colab / 纯本地时**：零网络探针直走下方纯本地 780M ROCm ∥ CPU 命令。替换路径变量（如 `$PROJ = "D:\my_live_sub"`）即可直接用于新演唱会项目。
 
 ---
 
@@ -129,7 +129,7 @@ ffprobe -v quiet -print_format json -show_format -show_streams -show_chapters "$
 $PY_ASR  = "<TOOL_ROOT>\venv\Scripts\python.exe"
 $SCRIPTS = "<TOOL_ROOT>\scripts"
 
-# A) Phase 0.2 一键风格确认图（10s 自动抽 3 真帧：歌名卡 + 歌词分割线 + MC Speaker_Tag）
+# A) Phase 0.2 一键风格确认图（仅在 Phase 0.1 现成字幕搜索结果出来后执行；10s 自动抽 3 真帧：歌名卡 + 歌词分割线 + MC Speaker_Tag）
 & $PY_ASR -B "$SCRIPTS\preview_theme_frames.py" --mode style --mkv "$MKV" --band mygo --proj-dir "$PROJ" --out "$PROJ\preview\style_confirm.png"
 
 # B) §5.3 终版 1 图视觉 QA 拼图（严格不传 fontsdir，自动覆盖最多 9 类活跃事件并扫 Parsed_ass 回退告警）
@@ -183,9 +183,11 @@ $SCRIPTS = "<TOOL_ROOT>\scripts"
 #   内置自动 `bootstrap ∥ encode/upload` 流式 `.ready` 队列重叠（t=0 立刻并发远端装包/预拉模型与本地 44.1kHz 16-bit FLAC 预裁上传，零上传空烧）；
 #   远端全曲 MelBand-RoFormer ov=2 + CUDA FP16 Whisper + Stage 1.5 -> 逐首原子回传 align/asr/*_asr.json + vocals_16k/*_vocals.wav；L4->A100 180s 熔断/中途断连自动回退本地全套
 & $PY_ASR -B "$SCRIPTS\colab_async_runner.py" --task song-pack --gpu-chain L4,A100 --proj-dir "$PROJ" --timeout-provision-sec 180 --auto-fallback
-#   [可选预热] Phase 0/Stage 1 拆轨并行启动 VM 预热 + 远端空闲看门狗（--idle-timeout-sec 600 防空烧，退出 0 后将 session 写入 warm_session.json）：
+#   [可选预热 · Phase 0.1 唯一允许与现成字幕搜索并行的工序] 搜现成字幕的同时启动 VM 预热 + 远端空闲看门狗（--idle-timeout-sec 600 防空烧，退出 0 后将 session 与 colab_home 写入 warm_session.json；搜索结果出来前严禁执行其他任何工序）：
 # & $PY_ASR -B "$SCRIPTS\colab_async_runner.py" --task warmup --gpu-chain L4,A100 --idle-timeout-sec 600
-#   拆轨完成后秒接预热会话（自动解除看门狗并跳过已完成的 bootstrap；若会话失效则干净回退 provision_chain）：
+#   若 Phase 0.1 命中现成字幕且用户选直接复用精修（跳过分离/ASR），立即用 warm_session.json 中的 colab_home 停机止损：
+# $warm = Get-Content "$TOOL_ROOT\tmp\colab_runner\warm_session.json" | ConvertFrom-Json; try { $oldUP,$oldH = $env:USERPROFILE,$env:HOME; $env:USERPROFILE = $env:HOME = $warm.colab_home; colab stop -s $warm.session } finally { $env:USERPROFILE,$env:HOME = $oldUP,$oldH }
+#   若确认自制，拆轨完成后秒接预热会话（自动解除看门狗并跳过已完成的 bootstrap；若会话失效则干净回退 provision_chain）：
 # & $PY_ASR -B "$SCRIPTS\colab_async_runner.py" --task song-pack --proj-dir "$PROJ" --session <id> --reuse-session --auto-fallback
 #   [多场联产] 一次跑 >=2 场经用户确认后切 A100,L4 并直接用 --proj-dirs 单会话共享批跑（自动按场原子落盘与按场回退）：
 # & $PY_ASR -B "$SCRIPTS\colab_async_runner.py" --task song-pack --proj-dirs "$DAY1" "$DAY2" --gpu-chain A100,L4 --auto-fallback

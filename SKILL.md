@@ -1,6 +1,6 @@
 ---
 name: live-concert-subtitler
-description: 面向日语及多语种 LIVE 演唱会蓝光（BD/MKV）的双语特效字幕制作完整工作流，同时覆盖「无 MC 纯歌曲」与「含 MC / 幕间剧混合」两类场次。默认采用「本地轻控制面 + Colab Pro 歌曲整包卸载（`colab_async_runner.py --task song-pack`，`L4 → A100` 链 + 3 分钟 `exit 42` 熔断/中途断连自动回退本地 780M ROCm ∥ CPU）」混合架构；用户明确指定「不用 Colab / 纯本地 / 离线」时零网络探针直走纯本地主力（AMD 780M ROCm 10.2 ∥ Zen4 CPU INT8 + Vulkan0 Haas/Nemotron + ERes2NetV2 闭集声纹）；一次跑 ≥2 场联产时主动提醒用户是否切换 `A100,L4`。涵盖开场优先全网检索现成字幕、让用户选样式前先出真实帧静态截图对比示例（不渲染示例视频）、5 乐队统一模板引擎（`ass_core.py` + `build_ass_unified.py` + `embed_fonts_ass.py`）、声学侦察分治、MC 专有名词词表与闭集声纹选择性 Contact Sheet 验声优、已知官方歌词当て字音素强对齐（含同源 Stage 1.5 人声能量孤岛补扫与 20ms RMS 精修）、libass 静态字体与矢量特效排版、独立声学与真帧渲染质检闭环，以及必做字体子集化并统一交付单文件内嵌 `[Fonts]` `.ass`（不再产出外置字体版或 `.srt`）。Use when 制作演唱会/LIVE/音乐会 BD 或 MKV 的中日/双语特效 ASS 字幕、处理无 MC 或含 MC 摇滚/金属现场人声分离与对齐、调度 Colab Pro 歌曲整包或本地 ROCm/Vulkan/CPU 流水线、设计 libass 舞台特效字幕或内嵌子集字体时。
+description: 面向日语及多语种 LIVE 演唱会蓝光（BD/MKV）的双语特效字幕制作完整工作流，同时覆盖「无 MC 纯歌曲」与「含 MC / 幕间剧混合」两类场次。默认采用「本地轻控制面 + Colab Pro 歌曲整包卸载（`colab_async_runner.py --task song-pack`，`L4 → A100` 链 + 3 分钟 `exit 42` 熔断/中途断连自动回退本地 780M ROCm ∥ CPU）」混合架构；用户明确指定「不用 Colab / 纯本地 / 离线」时零网络探针直走纯本地主力（AMD 780M ROCm 10.2 ∥ Zen4 CPU INT8 + Vulkan0 Haas/Nemotron + ERes2NetV2 闭集声纹）；一次跑 ≥2 场联产时主动提醒用户是否切换 `A100,L4`。涵盖开场优先全网检索现成字幕（搜索结果出来之前除可选 Colab 热机外严禁执行任何其他工序）、让用户选样式前先出真实帧静态截图对比示例（不渲染示例视频）、5 乐队统一模板引擎（`ass_core.py` + `build_ass_unified.py` + `embed_fonts_ass.py`）、声学侦察分治、MC 专有名词词表与闭集声纹选择性 Contact Sheet 验声优、已知官方歌词当て字音素强对齐（含同源 Stage 1.5 人声能量孤岛补扫与 20ms RMS 精修）、libass 静态字体与矢量特效排版、独立声学与真帧渲染质检闭环，以及必做字体子集化并统一交付单文件内嵌 `[Fonts]` `.ass`（不再产出外置字体版或 `.srt`）。Use when 制作演唱会/LIVE/音乐会 BD 或 MKV 的中日/双语特效 ASS 字幕、处理无 MC 或含 MC 摇滚/金属现场人声分离与对齐、调度 Colab Pro 歌曲整包或本地 ROCm/Vulkan/CPU 流水线、设计 libass 舞台特效字幕或内嵌子集字体时。
 ---
 
 # LIVE 演唱会双语字幕制作工作流（Live Concert Subtitler）
@@ -16,22 +16,26 @@ description: 面向日语及多语种 LIVE 演唱会蓝光（BD/MKV）的双语�
 
 ### 第零步：开场必做两件事（先搜现成字幕 + 先出示例再让用户选样式）
 
-#### 0.1 先去网上搜现成字幕（杜绝重复造轮子）
+#### 0.1 先去网上搜现成字幕（杜绝重复造轮子 · 全局硬门槛）
 
-在执行任何拆轨、人声分离或 ASR **之前**，必须第一时间全网检索是否已有本场 LIVE（对应 BD / DAY1·DAY2 版本）的现成外挂字幕（`.ass`/`.srt`）或字幕组公开资源（GitHub 字幕仓用 `gh` 检索，B 站 / 字幕库 / Bangumi / NGA / 贴吧 / Reddit / Nyaa 等公开站点用 `agent-reach` / 平台 CLI 检索）：
+> **Phase 0.1 强门禁（最高执行顺序约束）**：在**全网现成字幕搜索结果出来之前，除可选的 Colab 热机（`colab_async_runner.py --task warmup --gpu-chain L4,A100 --idle-timeout-sec 600`，仅在用户未禁用 Colab 时允许并行拉起）外，严禁执行任何其他工序**——包括但不限于 `preview_theme_frames.py --mode style` 抽帧预览、`ffprobe` 探查、`library_manager.py lookup/fetch-lrc`、拆轨（`extract_and_analyze_chapters.py`）、`init_manifest.py`、歌单/歌词抓取、人声分离与 ASR。
+
+第一时间全网检索是否已有本场 LIVE（对应 BD / DAY1·DAY2 版本）的现成外挂字幕（`.ass`/`.srt`）或字幕组公开资源（GitHub 字幕仓用 `gh` 检索，B 站 / 字幕库 / Bangumi / NGA / 贴吧 / Reddit / Nyaa 等公开站点用 `agent-reach` / 平台 CLI 检索）：
 
 - **命中可用现成字幕**：向用户汇报来源、语种（中日双语/纯日）、是否含 MC、特效水准及与当前 BD 版本的匹配度，让用户决定：
-  1. **直接复用精修（推荐省算力）**：跳过人声分离与全量 ASR，只做时间轴偏移校验/精修、简体中文化校译、按用户选定风格翻新特效与字体子集化；
-  2. **仅作参考底本**：仍走完整自制对齐流程，将其用于歌单/歌词与翻译交叉核对。
-- **未找到或仅有残缺 / 机翻 / 不同场次（如 DAY1 vs DAY2）版本**：如实告知用户未找到可直接复用的整场字幕（同巡演他场次可复用部分歌单与歌词译本），随后正常进入自制流程。
+  1. **直接复用精修（推荐省算力）**：跳过人声分离与全量 ASR（**若 Phase 0.1 已并行启动 Colab 热机，必须立即按 `warm_session.json` 中的 `colab_home` 停掉热机会话 `colab stop -s <session>`，杜绝空烧 CU**），只做时间轴偏移校验/精修、简体中文化校译、按用户选定风格翻新特效与字体子集化；
+  2. **仅作参考底本**：进入 Phase 0.2 并走完整自制对齐流程（后续 `--reuse-session` 直接复用 Phase 0.1 已热机的 Colab 会话），将其用于歌单/歌词与翻译交叉核对。
+- **未找到或仅有残缺 / 机翻 / 不同场次（如 DAY1 vs DAY2）版本**：如实告知用户未找到可直接复用的整场字幕（同巡演他场次可复用部分歌单与歌词译本），**此时才放行进入 Phase 0.2 与后续自制流程**（Phase 0.1 预热好的 Colab 会话待拆轨完毕后直接 `--reuse-session` 秒接）。
 
 #### 0.2 让用户选字幕样式之前，必须先给真实画面静态截图示例
 
+> **前置条件**：仅在 **Phase 0.1 现成字幕搜索结果出来** 并确认继续制作（自制或复用翻新样式）后，才启动本步骤。
+
 **严禁只靠文字描述就让用户盲选字体和特效！** 在请用户决定字幕样式之前，必须先完成以下动作并「看图选型」：
 
-1. **先抽真帧 + 扫静态字体 + Phase 0 隐藏并行**：
+1. **先抽真帧 + 扫静态字体 + Phase 0.2 隐藏并行**：
    - 使用 **`preview_theme_frames.py --mode style`** 约 10 秒一键从当前演唱会 MKV 自动抽取 3 个代表性真实舞台帧（开场歌名卡 + 强光舞台常规歌词含分割线 + MC 含 `Speaker_Tag`），结合本机可用**静态字体**（严禁 VF 可变字体）直接合成并拼接为 1 张带字体标注的静态确认图（严禁出示例 MP4）。
-   - **已定型 5 乐队隐藏并行提速**：在向用户发出 Phase 0.2 静态风格确认图并等待拍板的同时，可**并行执行零开销只读准备**（`ffprobe` 导出 `probe.json`、`library_manager.py lookup` 查曲库命中、全网现成字幕检索）；一旦确认无可直接复用的现成字幕且未禁用 Colab，可在 Stage 1 `extract_and_analyze_chapters.py` 拆轨的同时可选预先拉起 **`colab_async_runner.py --task warmup --gpu-chain L4,A100 --idle-timeout-sec 600`**（内置远端空闲看门狗防空烧 CU），拆轨完毕后直接用 `--task song-pack --session <id> --reuse-session` 秒接已预热好的 GPU 与缓存模型。
+   - **已定型 5 乐队等拍板期隐藏并行提速（严格在 Phase 0.1 搜索出结果之后）**：在向用户发出 Phase 0.2 静态风格确认图并等待拍板的同时，可**并行执行零开销只读准备**（`ffprobe` 导出 `probe.json`、`library_manager.py lookup` 查曲库命中）；确认自制且未禁用 Colab 时，Stage 1 拆轨完毕即可直接用 **`--task song-pack --session <id> --reuse-session`** 秒接 Phase 0.1 已预热好的 Colab GPU 与缓存模型（若 Phase 0.1 未提前热机，也可在 Stage 1 拆轨时补拉 `--task warmup --idle-timeout-sec 600`）。
 2. **按「是否已有同乐队已定型预设」分流渲染静态 PNG 示例（严禁出示例 MP4）**：
    - **已定型乐队样式直通模式（推荐提速，Phase 0 从 ~19 分钟压至 ~4 分钟）**：若 `<TOOL_ROOT>\library\themes\` 已存在该乐队的主题配置（目前已覆盖 5 乐队：`ave_mujica`「绯月歌剧」、`raise_a_suilen`「声波叛逆」、`mygo`「雾蓝诗笺」、`roselia`「深蓝蔷薇歌剧」、`togenashi_togeari`「赤刺朋克摇滚」，由统一引擎 `build_ass_unified.py --band <band>` + `embed_fonts_ass.py --theme <band>` 驱动；**新增乐队零核心代码改动**，只需新建含 `"aliases"` / `"min_anim_dur_ms"` / `"actor_fallback_chapter"` 与声明式 `"custom_vector"` `vector_specs` 的主题 JSON，或按需在 `library/themes/plugins/*.py` 放入 `@register_divider` / `@register_speaker_badge` / `@register_title_card` 外置 `\p4` 矢量插件并调用 `ass_core.normalize_p_zero`）且用户未明确要求换新风格，直接运行 `preview_theme_frames.py --mode style --mkv "$MKV" --band <band> --out "$PROJ\preview\style_confirm.png"` 渲染 1 张 3 格确认图（歌名卡 + 歌词 + MC），用户看一眼确认或提出微调即全速启动，无需从零重画 3 套方案。
    - **新乐队 / 换风格对比模式**：主动渲染 2–3 套备选静态 PNG 对比图集烧录到上述真实帧上供用户对比（明确标注所用静态字体名与排版特性，严禁渲染动态 MP4）。
@@ -67,7 +71,7 @@ description: 面向日语及多语种 LIVE 演唱会蓝光（BD/MKV）的双语�
 ## 2. 混合算力架构（默认 Colab Pro `song-pack` + 纯本地零探针回退）与 C 盘红线策略
 
 > **默认 Colab Pro 歌曲整包卸载 + 纯本地兜底策略（2026-11-29 升级）**：
-> - **默认主力（用户未指定禁用 Colab）**：拆轨、视觉排查、MC（`Haas` Vulkan0 + 切片级 Whisper 混合回退 + `ERes2NetV2` 选择性 Contact Sheet）、`align_lyrics.py`、ASS 构建、字体子集化与 Verifier 全部留在本地；**全部歌曲重算力一键交给 `colab_async_runner.py --task song-pack --gpu-chain L4,A100 --auto-fallback`**（通过官方 `google-colab-cli` v0.8.0：`nohup` + JSON 状态短轮询 + 15 MB SHA-256 分片传输 + D 盘状态隔离）。内置 **`bootstrap ∥ 本地 44.1kHz 16-bit FLAC 预转上传` 流式 `.ready` 队列重叠**（t=0 立刻在远端并发装依赖与预拉模型，边编码边上传、上传即入队处理，彻底消除上传期 GPU 空烧），并支持 **`--task warmup --idle-timeout-sec 600`** 配合 **`--session <id> --reuse-session`** 在 Stage 1 拆轨时提前预热 VM；远端全曲拉满 `MelBand-RoFormer Kim FT2-bleedless (ov=2)` + CUDA FP16 `faster-whisper large-v3-turbo (beam_size=5)` + 同源 Stage 1.5 `recover_asr_gaps.py`，逐首原子回传 `align/asr/chXX_asr.json`（及可选 `--raw-chapters` 的 `chXX_raw_asr.json`）与 ~2.2 MB 16k 单声道 FLAC（本地解包为 `audio/vocals_16k/chXX_vocals.wav`）。单场 ~10–12 分钟仅耗 **~0.35–0.45 CU**，且全曲享受零吉他串音外科手术分离。
+> - **默认主力（用户未指定禁用 Colab）**：拆轨、视觉排查、MC（`Haas` Vulkan0 + 切片级 Whisper 混合回退 + `ERes2NetV2` 选择性 Contact Sheet）、`align_lyrics.py`、ASS 构建、字体子集化与 Verifier 全部留在本地；**全部歌曲重算力一键交给 `colab_async_runner.py --task song-pack --gpu-chain L4,A100 --auto-fallback`**（通过官方 `google-colab-cli` v0.8.0：`nohup` + JSON 状态短轮询 + 15 MB SHA-256 分片传输 + D 盘状态隔离）。内置 **`bootstrap ∥ 本地 44.1kHz 16-bit FLAC 预转上传` 流式 `.ready` 队列重叠**（t=0 立刻在远端并发装依赖与预拉模型，边编码边上传、上传即入队处理，彻底消除上传期 GPU 空烧），并支持在 **Phase 0.1 搜现成字幕时即作为唯一允许并行的后台工序**拉起 **`--task warmup --idle-timeout-sec 600`** 提前预热 VM（其余所有工序严格等待搜索结果；若命中现成字幕转精修无需分离/ASR 则立即停机，走自制则在拆轨完成后以 **`--session <id> --reuse-session`** 秒接）；远端全曲拉满 `MelBand-RoFormer Kim FT2-bleedless (ov=2)` + CUDA FP16 `faster-whisper large-v3-turbo (beam_size=5)` + 同源 Stage 1.5 `recover_asr_gaps.py`，逐首原子回传 `align/asr/chXX_asr.json`（及可选 `--raw-chapters` 的 `chXX_raw_asr.json`）与 ~2.2 MB 16k 单声道 FLAC（本地解包为 `audio/vocals_16k/chXX_vocals.wav`）。单场 ~10–12 分钟仅耗 **~0.35–0.45 CU**，且全曲享受零吉他串音外科手术分离。
 > - **多场联产（≥2 场）提醒与批跑规则**：当用户一次下达 ≥2 场任务且未禁用 Colab 时，开跑前主动询问是否切 `--gpu-chain A100,L4`，直接用 **`--proj-dirs <day1> <day2>`** 在单会话内共享依赖与缓存模型批跑全部场次（远端自动隔离 `p0_chXX`/`p1_chXX` 并按场原子落盘与回退，连跑 35–50 首歌可额外省 ~8–10 分钟）。
 > - **3 分钟硬熔断 & 中途断连自动回退**：`--timeout-provision-sec 180` 内按 `L4 (90s) → A100 (90s)` 顺延分配（遇 `401/403` 认证错误立即秒断不空等），超时退 `exit 42` 或中途连续轮询失联时，`--auto-fallback` 保留已落盘曲目并自动切回**本地全套歌曲流水线**（780M ROCm `MDX23C-HQ` fast ∥ Zen4 CPU 2×4T `run_asr_batch.py` → 参数化 `recover_asr_gaps.py`）。
 > - **纯本地模式（用户明确要求不用 Colab / 纯本地 / 离线）**：零网络探针、不调用 `colab.exe`，全流程直接在本机（`Ryzen 7 8745HS` AVX-512 + `Radeon 780M` ROCm 10.2 / Vulkan0）~14–20 分钟闭环完成。
@@ -280,8 +284,10 @@ Windows 下 `DirectWrite` 会静默借用系统回退字体掩盖缺字；一旦
 > 可随时运行 **`run_pipeline.py --proj-dir "$PROJ" --stage status`** 查看各环节 `done/total` 进度看板与下一步推荐命令，并按阶段幂等执行 `ingest` / `audio` / `mc` / `align` / `build-verify` / `archive`（其中 Stage 5 `archive` 在 `align/mc_aligned.json` 与音频源齐全时自动串联 `voiceprint_manager.py enroll --append`，冷启动乐队一键反哺声纹库）。
 
 ```text
-Phase 0 (搜现成+给图选样式): preview_theme_frames.py --mode style (10s 3格确认图) || 零开销只读准备(ffprobe/曲库lookup/全网搜现成字幕)
-                             -> 确认无现成字幕后: 可选 colab_async_runner.py --task warmup (--idle-timeout-sec 600) || Stage 1 拆轨(ingest) & lyrics-researcher(fetch-lrc/prepare-song/MC词表)
+Phase 0.1 (先搜现成字幕)   : 全网搜现成字幕 || [唯一允许并行] 可选 colab_async_runner.py --task warmup (--idle-timeout-sec 600；搜索结果出来前严禁执行其他任何工序)
+Phase 0.2 (出结果后再启动) : [命中复用精修] 若无需分离/ASR 则立即停掉已热机 Colab -> 仅按需选样式并校译精修
+                             [确认自制] preview_theme_frames.py --mode style (10s 3格确认图) || 只读准备(ffprobe/曲库lookup)
+                             -> 拍板后 Stage 1 拆轨(ingest) & lyrics-researcher(fetch-lrc/prepare-song/MC词表)
 Phase 1 (重算力+MC+精译)   : [默认 Colab Pro] colab_async_runner.py --task song-pack (--session <id> --reuse-session 或多场 --proj-dirs <d1> <d2> --gpu-chain A100,L4; 内置 bootstrap || encode/upload 流式 .ready 重叠 + --auto-fallback)
                              [禁用 Colab / 熔断回退] 780M ROCm MDX23C-HQ fast ==> CPU INT8 2进程并发ASR -> 本地 recover_asr_gaps.py
                              || 本地同步跑 MC (Haas Vulkan0 双遍 + 切片级 Whisper 混合回退 + ERes2NetV2 Contact Sheet + draft_mc_bilingual.py 软建议) || translator (歌曲精校/sung_ja/歌名卡/MC精译)
@@ -291,10 +297,10 @@ Phase 3 (闭环+归档)        : verifier (verify_ass_gates.py Fail-Closed + pre
 
 ### 6.3 提速优化清单（默认 Colab Pro 歌曲整包 · 纯本地零探针兜底）
 
-1. **永久曲库 + 5 乐队统一工具库秒级复用 + 新曲速通助手（省 ~20–25 分钟，0 算力点）**：通过 `library_manager.py` 直接命中 `library\` 中已归档的同乐队精校曲（63 曲）、5 乐队词表与主题配置（`ave_mujica`/`raise_a_suilen`/`mygo`/`roselia`/`togenashi_togeari`）及 10 名 VA 闭集声纹（MyGO + RAS）；未入库新曲用 `library_manager.py fetch-lrc` 批量抓取 LRCLIB `.lrc`、`prepare-song --strict` 一键 1:1/OpenCC 校验并生成双语 JSON + `align_ja/`；同乐队沿用既有主题时 Phase 0 用 `preview_theme_frames.py --mode style` 10 秒直出 1 张 3 格确认图，并在等待拍板时并行跑 `ffprobe`/`lookup`/搜字幕。
+1. **永久曲库 + 5 乐队统一工具库秒级复用 + 新曲速通助手（省 ~20–25 分钟，0 算力点）**：通过 `library_manager.py` 直接命中 `library\` 中已归档的同乐队精校曲（63 曲）、5 乐队词表与主题配置（`ave_mujica`/`raise_a_suilen`/`mygo`/`roselia`/`togenashi_togeari`）及 10 名 VA 闭集声纹（MyGO + RAS）；未入库新曲用 `library_manager.py fetch-lrc` 批量抓取 LRCLIB `.lrc`、`prepare-song --strict` 一键 1:1/OpenCC 校验并生成双语 JSON + `align_ja/`；待 Phase 0.1 现成字幕搜索结果出来并确认继续后，同乐队沿用既有主题时 Phase 0.2 用 `preview_theme_frames.py --mode style` 10 秒直出 1 张 3 格确认图，并在等待拍板时并行跑 `ffprobe`/`lookup`（搜索结果出来前严禁抢跑）。
 2. **双日 / 多场巡演联产契约（省 40%–50% 词曲重复劳动 + `--proj-dirs` 单会话共享）**：同巡演 DAY1 + DAY2 联产时，共享根目录 `research/`（词表、全唯一曲目原词与 LRC）与 `translations/songs/`（`prepare-song --dual-day-songs`，20 首唯一曲目只校译一次、只做一次当て字 `sung_ja`），按分场隔离 `day1/` 与 `day2/` 独立时间轴、OCR、MC 与最终 `.ass`；**若一次连跑 ≥2 场且未禁用 Colab，开跑前必须主动提醒用户是否切换 `--gpu-chain A100,L4` 并直接用 `--proj-dirs <day1> <day2>` 在单会话内共享依赖与模型批跑全部场次（省 ~8–10 分钟）**；所有耗时脚本支持断点续跑，可用 `run_pipeline.py --stage status` 随时总览进度。
 3. **默认 Colab Pro `song-pack` 流式重叠 + 预热复用 + 纯本地模式 `fast_lrc_check` 省时**：
-   - **默认 Colab 模式**：内置 **`bootstrap ∥ encode/upload` 流式 `.ready` 队列重叠**（t=0 立刻并发装依赖/预拉模型与本地 44.1kHz 16-bit FLAC 预裁上传，零上传空烧），可选在 Stage 1 拆轨同时启动 `--task warmup --idle-timeout-sec 600` 并以 `--session <id> --reuse-session` 秒接；远端 L4/A100 一次性跑完全曲 `MelBand-RoFormer (ov=2)` + CUDA FP16 `large-v3-turbo` + 同源 Stage 1.5（跳过本地 `fast_lrc_check`，单场 ~10–12 分钟 / ~0.4 CU，同时本机 CPU/780M 完全空闲可全速跑 MC 与校译）；
+   - **默认 Colab 模式**：内置 **`bootstrap ∥ encode/upload` 流式 `.ready` 队列重叠**（t=0 立刻并发装依赖/预拉模型与本地 44.1kHz 16-bit FLAC 预裁上传，零上传空烧），可在 Phase 0.1 搜现成字幕时即作为唯一允许并行的后台工序启动 `--task warmup --idle-timeout-sec 600`（若命中现成字幕转精修且无需分离/ASR 则立即停机；走自制则在拆轨完成后以 `--session <id> --reuse-session` 秒接）；远端 L4/A100 一次性跑完全曲 `MelBand-RoFormer (ov=2)` + CUDA FP16 `large-v3-turbo` + 同源 Stage 1.5（跳过本地 `fast_lrc_check`，单场 ~10–12 分钟 / ~0.4 CU，同时本机 CPU/780M 完全空闲可全速跑 MC 与校译）；
    - **纯本地模式（用户禁用 Colab 时）**：`extract_and_analyze_chapters.py` 对 `pcm_*` 音轨直切并先吐前 4 章，**始终全曲跑本地 780M ROCm `MDX23C-HQ` 分离（约 27s/首，产出 `vocals_16k/chXX_vocals.wav` — 契约 4A 必选前提）**；随后对带 `.lrc` 曲目跑 `fast_lrc_check.py`（`±1` FFT 20ms RMS 全局粗锁 + 前/中/后 3×15s 窗内中位数音素验真 + Gate 4 起止 RMS 门禁叠加原音吉他 `bleed_mask`，严卡 `spread≤0.60s`）并传 `--fast-lrc-report` 给 `run_asr_batch.py`，放行曲目**仅跳过全首 CPU Whisper 与 Stage 1.5（绝不跳过人声分离）**，直接由 `align_lyrics.py` 自动消费 `fast_lrc_report.json` 做 LRC 平移 + 20ms RMS 精修与声学自检。
 4. **MC 切片级 Haas+Whisper 混合回退 + 闭集声纹选择性 Contact Sheet + 上下文软建议（保持歌曲 `beam_size=5`）**：常规 MC 默认走 `transcribe_mc_local.py`（`Haas-ja-v1.0` Vulkan0 双遍 ~30–33x RT + `Silero v6.3` + 掌声过滤 + 默认开启 `--hybrid-whisper-fallback` 对强欢呼吞词异常切片按需懒加载 CPU Whisper 补救并标 `[HYBRID_WHISPER]`，整章极端欢呼仍可 `--engine whisper`），`narration`/`relay`/`curtain_call` 免 VAD 能量切片；`diarize_contact_sheet.py --band <band>` 以 `ERes2NetV2` 严格门限（`0.85/0.30 & >=1.0s`）自动锁定 ~60–64% 发言并削减 `-60%` 人工看图量，再由 `draft_mc_bilingual.py --band <band>` 确定性合并骨架并为未锁定句生成不篡改硬锁的只读软建议（`self_intro` / `addressed->top2` / `short_gap_continuity`）；歌曲 ASR（无论 Colab FP16 还是本地 INT8）保持 `beam_size=5`、`vad_filter=False`（实测不要改 `beam_size=1`）。
 5. **统一可扩展乐队构建前硬断言 + 1 图视觉 QA + 单文件交付 + 自动归档反哺（消除返工轮次）**：

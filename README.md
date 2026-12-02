@@ -28,8 +28,9 @@
 
 ```mermaid
 flowchart LR
-    P0["Phase 0: 搜现成字幕 + 真实帧样式确认图"] --> S1["Stage 1: 章节拆轨与声学分析 + init_manifest"]
-    P0 -. "可选并行预热 (--task warmup)" .-> COLAB
+    P01["Phase 0.1: 全网搜现成字幕\n(结果出来前仅允许并行 Colab 热机)"] -->|"确认继续"| P02["Phase 0.2: 真实帧 10s 样式确认图 + 只读准备"]
+    P01 -. "唯一允许并行 (--task warmup；复用现成字幕则停机)" .-> COLAB
+    P02 --> S1["Stage 1: 章节拆轨与声学分析 + init_manifest"]
     S1 -->|"歌曲章节"| COLAB["默认 Colab song-pack (RoFormer + Whisper + Stage 1.5)\n或纯本地 ROCm 分离 + fast_lrc_check + CPU Whisper"]
     S1 -->|"MC / 朗读章节"| MC["Haas 双遍 + 切片级 Whisper 补漏\n+ ERes2NetV2 声纹 Contact Sheet + 软建议骨架"]
     COLAB --> ALIGN["Stage 2: 音素 DP + 20ms RMS 精修 + 吉他串音屏蔽"]
@@ -128,7 +129,7 @@ python -B scripts/library_manager.py doctor
 可通过环境变量 `LCS_TOOL_ROOT` 指定工具目录（默认自动定位仓库根目录）。详细命令与参数速查见 [references/tool-commands.md](references/tool-commands.md)：
 
 ```bash
-# 0. Phase 0.2：10 秒从真实视频帧渲染 3 格样式确认图（不渲染示例视频）
+# 0. Phase 0.2（仅在 Phase 0.1 现成字幕搜索出结果后执行）：10 秒从真实视频帧渲染 3 格样式确认图（不渲染示例视频）
 python -B scripts/preview_theme_frames.py --mode style --mkv "/path/to/concert.mkv" --band mygo --out "/path/to/proj/preview/style_confirm.png"
 
 # 1. 拆轨、声学分析并生成 manifest.json
